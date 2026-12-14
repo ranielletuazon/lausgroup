@@ -85,18 +85,6 @@
         ]
     },
     {
-        "brandName": "Carmix",
-        "logoImage": "carmixlogo.jpg",
-        "category": "Auto Industry",
-        "href": "/carmix",
-        "banner": "",
-        "address": "",
-        "contacts": [],
-        "website": "",
-        "description": [],
-        "showInAutomotive": true
-    },
-    {
         "brandName": "Laus Auto Finance",
         "logoImage": "laflogo.jpg",
         "category": "Auto Industry",

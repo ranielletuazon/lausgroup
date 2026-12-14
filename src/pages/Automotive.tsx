@@ -1,6 +1,6 @@
 import Header from "../components/Header";
 import Footer from "../components/Footer";
-import { automotiveBrands, trucksBuses, affiliates } from "../assets/data";
+import { automotiveBrands, trucksBuses } from "../assets/data";
 
 export default function Automotive() {
     // The brand groups on this page, each sorted A to Z.
@@ -8,10 +8,9 @@ export default function Automotive() {
     const SECTIONS = [
         {
             title: "Cars",
-            brands: [
-                ...automotiveBrands,
-                ...affiliates.filter((brand) => brand.showInAutomotive),
-            ].sort((a, b) => a.brandName.localeCompare(b.brandName)),
+            brands: [...automotiveBrands].sort((a, b) =>
+                a.brandName.localeCompare(b.brandName),
+            ),
         },
         {
             title: "Trucks and buses",

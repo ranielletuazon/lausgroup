@@ -34,6 +34,10 @@ const getServerReducedMotion = () => false;
  * 1 slide  -> a plain image.
  * 2+ slides -> a carousel with crossfade, autoplay, progress bar, dots,
  *              arrows, swipe, keyboard support and a pause button.
+ *
+ * The banner has a fixed height per screen size (h-64 / sm:h-80 / md:h-[28rem] / lg:h-[32rem]).
+ * Each image is shown whole (object-contain), and a blurred copy of it fills the
+ * empty sides, so square and wide banners both look right.
  */
 export default function HeroBanner({
     slides,
@@ -100,11 +104,21 @@ export default function HeroBanner({
     // Single image: no carousel UI at all.
     if (!isCarousel) {
         return (
-            <div className={className}>
+            <div
+                className={`relative h-64 w-full overflow-hidden bg-neutral-900 sm:h-80 md:h-[28rem] lg:h-[32rem] ${className}`}
+            >
+                {/* Blurred copy that fills the empty sides */}
+                <img
+                    src={slides[0].src}
+                    alt=""
+                    aria-hidden="true"
+                    className="absolute inset-0 h-full w-full scale-110 object-cover opacity-50 blur-2xl"
+                />
+                {/* The banner itself, shown whole */}
                 <img
                     src={slides[0].src}
                     alt={slides[0].alt}
-                    className="block h-auto w-full"
+                    className="relative h-full w-full object-contain"
                 />
             </div>
         );
@@ -133,14 +147,17 @@ export default function HeroBanner({
         <section
             aria-roledescription="carousel"
             aria-label="Featured dealerships and promotions"
-            className={`relative w-full touch-pan-y select-none overflow-hidden bg-neutral-900 ${className}`}
+            className={`relative h-64 w-full touch-pan-y select-none overflow-hidden bg-neutral-900 sm:h-80 md:h-[28rem] lg:h-[32rem] ${className}`}
             onKeyDown={handleKeyDown}
             onPointerDown={handlePointerDown}
             onPointerUp={handlePointerUp}
             onPointerCancel={() => (touchStartX.current = null)}
         >
-            {/* Slides share one grid cell, so the banner is as tall as the tallest image. */}
-            <div className="grid" aria-live={playing ? "off" : "polite"}>
+            {/* Slides are stacked on top of each other and fade in and out */}
+            <div
+                className="absolute inset-0"
+                aria-live={playing ? "off" : "polite"}
+            >
                 {slides.map((slide, i) => (
                     <div
                         key={slide.src}
@@ -148,17 +165,26 @@ export default function HeroBanner({
                         aria-roledescription="slide"
                         aria-label={`${i + 1} of ${count}`}
                         aria-hidden={i !== current}
-                        className={`col-start-1 row-start-1 transition-opacity duration-1000 motion-reduce:transition-none ${
+                        className={`absolute inset-0 transition-opacity duration-1000 motion-reduce:transition-none ${
                             i === current
                                 ? "z-10 opacity-100"
                                 : "pointer-events-none opacity-0"
                         }`}
                     >
+                        {/* Blurred copy that fills the empty sides */}
+                        <img
+                            src={slide.src}
+                            alt=""
+                            aria-hidden="true"
+                            draggable={false}
+                            className="absolute inset-0 h-full w-full scale-110 object-cover opacity-50 blur-2xl"
+                        />
+                        {/* The banner itself, shown whole */}
                         <img
                             src={slide.src}
                             alt={slide.alt}
                             draggable={false}
-                            className="block h-full w-full object-cover"
+                            className="relative h-full w-full object-contain"
                         />
                     </div>
                 ))}

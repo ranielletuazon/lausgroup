@@ -8,9 +8,9 @@ export default function Affiliates() {
     const SECTIONS = [
         {
             title: "Affiliates",
-            brands: affiliates
-                .filter((brand) => !brand.showInAutomotive)
-                .sort((a, b) => a.brandName.localeCompare(b.brandName)),
+            brands: [...affiliates].sort((a, b) =>
+                a.brandName.localeCompare(b.brandName),
+            ),
         },
         {
             title: "Food group",
