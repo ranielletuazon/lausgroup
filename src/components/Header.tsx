@@ -41,7 +41,7 @@ export default function Header() {
         { label: "Home", href: "/" },
         {
             label: "About us",
-            href: "/about-us/company-profile",
+            href: "/about-us",
             description: "Learn who we are and what drives the group.",
             columns: "columns-1",
             links: [
@@ -62,11 +62,7 @@ export default function Header() {
             description:
                 "Cars, trucks and buses from every brand we carry across our dealerships.",
             columns: "columns-4",
-            links: [
-                ...automotiveBrands,
-                ...trucksBuses,
-                ...affiliates.filter((brand) => brand.showInAutomotive),
-            ]
+            links: [...automotiveBrands, ...trucksBuses]
                 .sort((a, b) => a.brandName.localeCompare(b.brandName))
                 .map((brand) => ({
                     label: brand.brandName,
@@ -95,12 +91,10 @@ export default function Header() {
             groups: [
                 {
                     heading: "Affiliates",
-                    links: affiliates
-                        .filter((brand) => !brand.showInAutomotive)
-                        .map((brand) => ({
-                            label: brand.brandName,
-                            href: brand.href,
-                        })),
+                    links: affiliates.map((brand) => ({
+                        label: brand.brandName,
+                        href: brand.href,
+                    })),
                 },
                 {
                     heading: "Food Group",

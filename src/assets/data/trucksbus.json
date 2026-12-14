@@ -2,16 +2,131 @@
     {
         "brandName": "Foton",
         "logoImage": "fotonlogo.jpg",
-        "href": "/foton"
+        "href": "/foton",
+        "banners": ["fotonbanner.jpg"],
+        "dealerships": [
+            {
+                "name": "Foton Bacolor Pampanga",
+                "href": "/foton-bacolor-pampanga",
+                "logoImage": "fotonbacolorlogo.jpg",
+                "banners": ["fotonbacolorbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "Jose Abad Santos Avenue, Bacolor, Pampanga",
+                        "phones": [
+                            "+63 918 854 2280 - Sales, Services, Parts",
+                            "+63 918 854 2994 - Sales, Services, Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=FTN-BAC",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=1wzwoCNsfb7Yv_H6COtbaIJ0TFlkXZaQ&ehbc=2E312F"
+            },
+            {
+                "name": "Foton Metro Clark",
+                "href": "/foton-metro-clark",
+                "logoImage": "fotonclarklogo.jpg",
+                "banners": ["fotonclarkbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "McArthur Highway, Dau, Mabalacat City, Pampanga",
+                        "phones": [
+                            "+63 998 587 8215 - Sales",
+                            "+63 918 854 2904 - Services",
+                            "+63 919 065 0054 - Services, Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=FTN-CLRK",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=1wzwoCNsfb7Yv_H6COtbaIJ0TFlkXZaQ&ehbc=2E312F"
+            }
+        ],
+        "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=1wzwoCNsfb7Yv_H6COtbaIJ0TFlkXZaQ&ehbc=2E312F"
     },
     {
-        "brandName": "Fuso",
+        "brandName": "Fuso Carworld",
         "logoImage": "fusologo.jpg",
-        "href": "/fuso"
+        "href": "/fuso-carworld-pampanga",
+        "banners": ["fusobanner.jpg"],
+        "departments": [
+            {
+                "name": "Contact Number/s",
+                "address": "Levy P. Laus Corporate Centre, Event Centre Boulevard, LausGroup Complex JASA, City of San Fernando, Pampanga",
+                "phones": [
+                    "+63 998 587 8277 - Sales, Services, Parts",
+                    "+63 45 649 4836 - Sales, Services, Parts"
+                ],
+                "hours": [
+                    "Monday to Friday: 8:30AM - 5:30PM",
+                    "Saturday: 8:30AM - 5:00PM"
+                ]
+            }
+        ],
+        "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=CFPI-HO",
+        "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=1jFl5ucNd4xcgv4WhOZ-scrVmcFXgdm8&ehbc=2E312F"
     },
     {
-        "brandName": "Hyundai - T&B",
+        "brandName": "Hyundai - Trucks and Busses",
         "logoImage": "hyundailogo.jpg",
-        "href": "/hyundai-trucks-and-bus"
+        "href": "/hyundai-tb",
+        "banners": ["hyundaitbbanner.jpg"],
+        "dealerships": [
+            {
+                "name": "Hyundai T&B Baliwag",
+                "href": "/hyundai-tb-baliwag",
+                "logoImage": "hyundaitbbaliwaglogo.jpg",
+                "banners": ["hyundaitbbaliwagbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "DRT Highway, Baliwag, Bulacan",
+                        "phones": [
+                            "+63 999 223 0304 - Sales",
+                            "+63 918 854 2650 - Services, Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=HYD-BLGT",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=1XVUjKc5JnM9HgZcc9GApTckVgQhqk4A&ehbc=2E312F"
+            },
+            {
+                "name": "Hyundai T&B Clark",
+                "href": "/hyundai-tb-clark",
+                "logoImage": "hyundaitbclarklogo.jpg",
+                "banners": ["hyundaitbclarkbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "LGC Automotive Services Bldg., M. A. Roxas Highway, Clark Freeport Zone 2009",
+                        "phones": [
+                            "+63 998 587 8685 - Sales",
+                            "+63 917 835 5947 - Sales",
+                            "+63 918 854 2650 - Services, Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=HYD-CLRKT",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=1XVUjKc5JnM9HgZcc9GApTckVgQhqk4A&ehbc=2E312F"
+            }
+        ],
+        "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=1XVUjKc5JnM9HgZcc9GApTckVgQhqk4A&ehbc=2E312F"
     }
 ]

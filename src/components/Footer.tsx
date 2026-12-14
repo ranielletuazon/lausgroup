@@ -166,7 +166,7 @@ export default function Footer() {
                                 loading="lazy"
                                 allowFullScreen
                                 referrerPolicy="strict-origin-when-cross-origin"
-                                className="h-44 w-full border-0 grayscale contrast-125"
+                                className="h-44 w-full border-0"
                             />
                         </div>
 
@@ -192,7 +192,7 @@ export default function Footer() {
                             |
                         </span>
                         <a
-                            href="/data-privacy-notice"
+                            href="/privacy-policy"
                             className="underline underline-offset-4 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-500"
                         >
                             Data Privacy Notice

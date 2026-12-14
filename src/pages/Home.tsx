@@ -29,13 +29,22 @@ const heroSlides = [
 
 // Every brand section, in display order. Backgrounds alternate automatically.
 const brandSections = [
-    { id: "automotive", title: "Automotive", brands: automotiveBrands },
+    {
+        id: "automotive",
+        title: "Automotive",
+        // Brands flagged "showInAffiliates" (like Carmix) show under Affiliates instead
+        brands: automotiveBrands.filter((brand) => !brand.showInAffiliates),
+    },
     { id: "trucks-buses", title: "Trucks and Buses", brands: trucksBuses },
     { id: "motorbikes", title: "Motorbike", brands: motorbikes },
     {
         id: "affiliates",
         title: "Affiliates",
-        brands: affiliates,
+        // Affiliates, plus automotive brands flagged to show here too (like Carmix)
+        brands: [
+            ...affiliates,
+            ...automotiveBrands.filter((brand) => brand.showInAffiliates),
+        ],
     },
     {
         id: "food",
@@ -299,14 +308,11 @@ export default function Home() {
                                 Talk to a LausGroup dealership today.
                             </p>
                             <div className="flex flex-wrap justify-center gap-3">
-                                <a
-                                    href="/contact?type=test-drive"
-                                    className={btnPrimary}
-                                >
+                                <a href="/contact-us" className={btnPrimary}>
                                     TEST DRIVE
                                 </a>
                                 <a
-                                    href="/contact?type=quotation"
+                                    href="/contact-us"
                                     className={btnOutlineLight}
                                 >
                                     REQUEST FOR A VEHICLE QUOTATION

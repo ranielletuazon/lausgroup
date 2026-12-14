@@ -2,96 +2,1466 @@
     {
         "brandName": "Baic",
         "logoImage": "baiclogo.jpg",
-        "href": "/baic"
+        "href": "/baic",
+        "banners": ["baicbanner.jpg"],
+        "departments": [
+            {
+                "name": "Contact Number/s",
+                "address": "Jose Abad Santos Avenue, Bacolor, Pampanga",
+                "phones": ["+63 920 972 9027 - Sales"],
+                "hours": []
+            }
+        ],
+        "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=BAIC-BAC",
+        "mapEmbed": "https://www.google.com/maps/d/embed?mid=16fcf_QHQQVUxMDv2KnA425G5fwSN_qY&ehbc=2E312F"
     },
     {
-        "brandName": "BMW",
+        "brandName": "BMW Pampanga Premiere",
         "logoImage": "bmwlogo.jpg",
-        "href": "/bmw"
+        "href": "/bmw-pampanga-premiere",
+        "banners": ["bmwpremierebanner.jpg"],
+        "departments": [
+            {
+                "name": "Contact Number/s",
+                "address": "Ground Floor, CGIC Bldg. Jose Abad Santos Avenue,City of San Fernando, Pampanga 2000, Philippines",
+                "phones": ["+63 918 854 2431 - Sales, Services, Parts"],
+                "hours": [
+                    "Monday to Friday: 8:30AM - 5:30PM",
+                    "Saturday: 8:30AM - 5:00PM"
+                ],
+                "email": "customercare@premiercarsbmw.com.ph"
+            }
+        ],
+        "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=BMW-PAM",
+        "mapEmbed": "https://www.google.com/maps/d/embed?mid=1dDndcNPiIoRGjCh2V2fI2os0X4nB4kA&ehbc=2E312F"
     },
     {
-        "brandName": "Changhe Automobile",
+        "brandName": "Carmix",
+        "logoImage": "carmixlogo.jpg",
+        "href": "/carmix-pampanga",
+        "showInAffiliates": true,
+        "banners": ["carmixbanner.jpg"],
+        "departments": [
+            {
+                "name": "Contact Number/s",
+                "address": "Jose, Abad Santos Avenue, City of San Fernando, Pampanga, 2000, Philippines",
+                "phones": [
+                    "+63 45 961 7746 - Sales",
+                    "+63 45 861 4775 - Sales"
+                ],
+                "hours": [
+                    "Monday to Friday: 8:30AM - 5:30PM",
+                    "Saturday: 8:30AM - 5:00PM"
+                ]
+            }
+        ],
+        "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=CAR-PAM",
+        "mapEmbed": ""
+    },
+    {
+        "brandName": "Changhe",
         "logoImage": "changhelogo.jpg",
-        "href": "/changhe-automobile"
+        "href": "/changhe-automobile",
+        "banners": ["changhebanner.jpg"],
+        "dealerships": [
+            {
+                "name": "Changhe La Union",
+                "href": "/changhe-la-union",
+                "logoImage": "changhelaunionlogo.jpg",
+                "banners": ["changhelaunionbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "National Highway, Tabtabungao Rosario, La Union",
+                        "phones": [
+                            "+63 918 854 2640 - Sales",
+                            "+63 919 065 4359 - Services and Parts",
+                            "+63 917-500-6461 - Services and Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=CHGE-LUN",
+                "mapEmbed": "https://www.google.com/maps/d/embed?mid=1dDndcNPiIoRGjCh2V2fI2os0X4nB4kA&ehbc=2E312F"
+            },
+            {
+                "name": "Changhe Pampanga",
+                "href": "/changhe-pampanga",
+                "logoImage": "changhepampangalogo.jpg",
+                "banners": ["changhepampangabanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "Jose Abad Santos Avenue Macabacle, Bacolor, Pampanga",
+                        "phones": ["+63 918 854 2256 - Sales, Services, Parts"],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=CHGE-BAC",
+                "mapEmbed": "https://www.google.com/maps/d/embed?mid=1Lcwk_0jlcHkQ4l9RtuAXP0sTKTjA4Ho&ehbc=2E312F"
+            }
+        ],
+        "mapEmbed": "https://www.google.com/maps/d/embed?mid=1Lcwk_0jlcHkQ4l9RtuAXP0sTKTjA4Ho&ehbc=2E312F"
     },
     {
         "brandName": "Chery",
         "logoImage": "cherylogo.jpg",
-        "href": "/chery"
+        "href": "/chery",
+        "banners": ["cherybanner.jpg"],
+        "departments": [
+            {
+                "name": "Contact Number/s",
+                "address": "Jose Abad Santos Avenue, Macabacle, Bacolor, Pampanga",
+                "phones": ["+63 918 854 2256 - Sales, Services, Parts"],
+                "hours": [
+                    "Monday to Friday: 8:30AM - 5:30PM",
+                    "Saturday: 8:30AM - 5:00PM"
+                ],
+                "email": "emdelrosario@lausgroup.com.ph"
+            }
+        ],
+        "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=CHRY-BAC",
+        "mapEmbed": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15413.937456179698!2d120.668588!3d15.0213021!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3396f7e35fecfe47%3A0xe31e6b851227f5f9!2sChery%20Bacolor!5e0!3m2!1sen!2sph!4v1724915588322!5m2!1sen!2sph"
     },
     {
         "brandName": "Chevrolet",
         "logoImage": "chevroletlogo.jpg",
-        "href": "/chevrolet"
+        "href": "/chevrolet",
+        "banners": ["chevroletbanner.jpg"],
+        "dealerships": [
+            {
+                "name": "Chevrolet Baguio",
+                "href": "/chevrolet-baguio",
+                "logoImage": "chevbaguio.jpg",
+                "banners": ["chevroletbaguiobanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "125 Marcos Highway Sto. Tomas Proper, Baguio City",
+                        "phones": ["+63 918 854 2708 - Sales, Services, Parts"],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=CHV-BAG",
+                "mapEmbed": "https://www.google.com/maps/d/embed?mid=1JyRQnoypuJGDQhZAPc_Whk5as9frNIQ&ehbc=2E312F"
+            },
+            {
+                "name": "Chevrolet Dagupan",
+                "href": "/chevrolet-dagupan",
+                "logoImage": "chevdagupan.jpg",
+                "banners": ["chevroletdagupanbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "Dagupan-Binmaley Road, Dagupan, Pangasinan, Philippines, 2400",
+                        "phones": [
+                            "+63 918 854 2423 - Sales",
+                            "+63 918 854 2309 - Services, Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=CHV-DAG",
+                "mapEmbed": "https://www.google.com/maps/d/embed?mid=1JyRQnoypuJGDQhZAPc_Whk5as9frNIQ&ehbc=2E312F"
+            },
+            {
+                "name": "Chevrolet Ilocos Norte",
+                "href": "/chevrolet-ilocos-norte",
+                "logoImage": "chevilocos.jpg",
+                "banners": ["chevroletilocosbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "San Marcos, San Nicolas, Ilocos Norte, Philippines 2901",
+                        "phones": [
+                            "+63 918 854 2991 - Sales",
+                            "+63 918 854 2125 - Services, Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=CHV-ILO",
+                "mapEmbed": "https://www.google.com/maps/d/embed?mid=1JyRQnoypuJGDQhZAPc_Whk5as9frNIQ&ehbc=2E312F"
+            },
+            {
+                "name": "Chevrolet Pampanga",
+                "href": "/chevrolet-pampanga",
+                "logoImage": "chevpampanga.jpg",
+                "banners": ["chevroletpampangabanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "Jose Abad Santos Avenue, San Fernando City, Pampanga, Philippines",
+                        "phones": [
+                            "+63 918 854 2221 - Sales",
+                            "+63 918 854 2487 - Services, Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=CHV-PAM",
+                "mapEmbed": "https://www.google.com/maps/d/embed?mid=1JyRQnoypuJGDQhZAPc_Whk5as9frNIQ&ehbc=2E312F"
+            }
+        ],
+        "mapEmbed": "https://www.google.com/maps/d/embed?mid=1JyRQnoypuJGDQhZAPc_Whk5as9frNIQ&ehbc=2E312F"
     },
     {
         "brandName": "Ford",
         "logoImage": "fordlogo.jpg",
-        "href": "/ford"
+        "href": "/ford",
+        "banners": ["fordbanner.jpg"],
+        "dealerships": [
+            {
+                "name": "Ford Cabanatuan",
+                "href": "/ford-cabanatuan",
+                "logoImage": "fordcabanatuanlogo.jpg",
+                "banners": ["fordcabanatuanbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Sales",
+                        "address": "Maharlika Highway, Sumacab Este, Cabanatuan City, 3100, Philippines",
+                        "phones": ["+63 918 854 2222"],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    },
+                    {
+                        "name": "Services",
+                        "address": "Ground Floor, CGIC Bldg. Jose Abad Santos Avenue,City of San Fernando, Pampanga 2000, Philippines",
+                        "phones": ["+63 918 854 2986"],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=FRD-CAB",
+                "mapEmbed": "https://www.google.com/maps/d/embed?mid=168D6Fo20kfi9ZCE4O8DFRoyeYXpVh8U&ehbc=2E312F"
+            },
+            {
+                "name": "Ford Clark",
+                "href": "/ford-clark",
+                "logoImage": "fordclarklogo.jpg",
+                "banners": ["fordclarkbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "LGC Automotive Services Bldg., M.A. Roxas Highway, Clark Freeport Zone 2009",
+                        "phones": ["+63 998 590 0383 - Sales, Services, Parts"],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=FRD-CLRK",
+                "mapEmbed": "https://www.google.com/maps/d/embed?mid=168D6Fo20kfi9ZCE4O8DFRoyeYXpVh8U&ehbc=2E312F"
+            },
+            {
+                "name": "Ford Dagupan",
+                "href": "/ford-dagupan",
+                "logoImage": "forddagupanlogo.jpg",
+                "banners": ["forddagupanbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "Lucao District, Dagupan City, 2400, Philippines",
+                        "phones": [
+                            "+63 918 854 2948 - Sales",
+                            "+63 918 854 2145 - Services, Parts",
+                            "+63 918 854 2165 - Services, Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=FRD-DAG",
+                "mapEmbed": "https://www.google.com/maps/d/embed?mid=168D6Fo20kfi9ZCE4O8DFRoyeYXpVh8U&ehbc=2E312F"
+            },
+            {
+                "name": "Ford Ilocos Norte",
+                "href": "/ford-ilocos-norte",
+                "logoImage": "fordilocoslogo.jpg",
+                "banners": [""],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "San Marcos, San Nicolas, Ilocos Norte, 2901, Philippines",
+                        "phones": [
+                            "+63 918 854 2300 - Sales",
+                            "+63 918 854 2275 - Services, Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=FRD-ILO",
+                "mapEmbed": "https://www.google.com/maps/d/embed?mid=168D6Fo20kfi9ZCE4O8DFRoyeYXpVh8U&ehbc=2E312F"
+            },
+            {
+                "name": "Ford Isabela",
+                "href": "/ford-isabela",
+                "logoImage": "fordisabelalogo.jpg",
+                "banners": ["fordisabelabanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "National Highway, Batal, Santiago City, Isabela 3311, Philippines",
+                        "phones": [
+                            "+63 928 550 0803 - Sales",
+                            "+63 918 854 2398 - Services, Parts",
+                            "+63 917 551 5853 - Services, Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=FRD-ISA",
+                "mapEmbed": "https://www.google.com/maps/d/embed?mid=168D6Fo20kfi9ZCE4O8DFRoyeYXpVh8U&ehbc=2E312F"
+            },
+            {
+                "name": "Ford Libis",
+                "href": "/ford-libis",
+                "logoImage": "fordlibislogo.jpg",
+                "banners": ["fordlibisbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "186 E. Rodriguez Jr. Ave., Bagumbayan, Quezon City, 1110, Philippines",
+                        "phones": [
+                            "+63 998 954 2814 - Sales",
+                            "+63 998 587 8331 - Services",
+                            "+63 918 854 2239 - Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=FRD-LIB",
+                "mapEmbed": "https://www.google.com/maps/d/embed?mid=168D6Fo20kfi9ZCE4O8DFRoyeYXpVh8U&ehbc=2E312F"
+            },
+            {
+                "name": "Ford Metro Baguio",
+                "href": "/ford-metro-baguio",
+                "logoImage": "fordmetrologo.jpg",
+                "banners": ["fordmetrobanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "Marcos Highway, Tuba, Benguet Philippines 2603",
+                        "phones": [
+                            "+63 918 854 2453 - Sales",
+                            "+63 918 854 2213 - Services, Parts",
+                            "02 - 86372044 - Telephone"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=FRD-BAG",
+                "mapEmbed": "https://www.google.com/maps/d/embed?mid=168D6Fo20kfi9ZCE4O8DFRoyeYXpVh8U&ehbc=2E312F"
+            },
+            {
+                "name": "Ford Pampanga",
+                "href": "/ford-pampanga",
+                "logoImage": "fordpampangalogo.jpg",
+                "banners": ["fordpampangabanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Sales",
+                        "address": "Jose Abad Santos Avenue, City of San Fernando, Pampanga, 2000, Philippines",
+                        "phones": [
+                            "+63 998 551 8791",
+                            "+63 998 587 8665",
+                            "+63 918 854 2169"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    },
+                    {
+                        "name": "Services",
+                        "address": "Jose Abad Santos Avenue, City of San Fernando, Pampanga, 2000, Philippines",
+                        "phones": [
+                            "+63 918 854 2947",
+                            "+63 918 854 2402",
+                            "+63 918 854 2767"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    },
+                    {
+                        "name": "Parts",
+                        "address": "Jose Abad Santos Avenue, City of San Fernando, Pampanga, 2000, Philippines",
+                        "phones": ["+63 918 854 2365", "+63 998 587 8235"],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=FRD-PAM",
+                "mapEmbed": "https://www.google.com/maps/d/embed?mid=168D6Fo20kfi9ZCE4O8DFRoyeYXpVh8U&ehbc=2E312F"
+            },
+            {
+                "name": "Ford Subic",
+                "href": "/ford-subic",
+                "logoImage": "fordsubiclogo.jpg",
+                "banners": ["fordsubicbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "Lot C-2, Subic Bay Gateway Park, Phase 1, Commercial Area, Subic Bay Freeport Zone, 2209, Philippines",
+                        "phones": [
+                            "+63 918 854 2421 - Sales",
+                            "+63 918 854 2354 - Sales",
+                            "+63 918 854 2217 - Services",
+                            "+63 998 587 8211 - Services",
+                            "+63 939 901 7195 - Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=FRD-SUB",
+                "mapEmbed": "https://www.google.com/maps/d/embed?mid=168D6Fo20kfi9ZCE4O8DFRoyeYXpVh8U&ehbc=2E312F"
+            },
+            {
+                "name": "Ford Tarlac",
+                "href": "/ford-tarlac",
+                "logoImage": "fordtarlaclogo.jpg",
+                "banners": ["fordtarlacbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "McArthur Highway, San Nicolas, Tarlac City, Tarlac, 2300, Philippines",
+                        "phones": [
+                            "+63 918 854 2322 - Sales",
+                            "+63 918 854 2934 - Services, Parts",
+                            "+63 919 003 6317 - Services, Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=FRD-TAR",
+                "mapEmbed": "https://www.google.com/maps/d/embed?mid=168D6Fo20kfi9ZCE4O8DFRoyeYXpVh8U&ehbc=2E312F"
+            }
+        ],
+
+        "mapEmbed": "https://www.google.com/maps/d/embed?mid=168D6Fo20kfi9ZCE4O8DFRoyeYXpVh8U&ehbc=2E312F"
     },
     {
         "brandName": "Geely",
         "logoImage": "geelylogo.jpg",
-        "href": "/geely"
+        "href": "/geely",
+        "banners": ["geelybanner.jpg", "geelybanner2.jpg"],
+        "dealerships": [
+            {
+                "name": "Geely Baguio",
+                "href": "/geely-baguio",
+                "logoImage": "geelybaguiologo.jpg",
+                "banners": ["geelybanners.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "Marcos Highway, Poblacion, Tuba, Benguet",
+                        "phones": ["+63 999 229 6756 - Sales, Services, Parts"],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=GLY-BAG",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=1VvfKa0QqjsJYs_qneCYArMX4STTLjCc&ehbc=2E312F"
+            },
+            {
+                "name": "Geely Pampanga",
+                "href": "/geely-pampanga",
+                "logoImage": "geelypampangalogo.jpg",
+                "banners": ["geelybanners.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "Jose Abad Santos Avenue, Macabacle, Bacolor, Pampanga",
+                        "phones": ["+63 918 854 2766 - Sales, Services, Parts"],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=GLY-PAM",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=1VvfKa0QqjsJYs_qneCYArMX4STTLjCc&ehbc=2E312F"
+            },
+            {
+                "name": "Geely La Union",
+                "href": "/geely-la-union",
+                "logoImage": "geelylaunionlogo.jpg",
+                "banners": ["geelybanners.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "Haima La Union, National Highway, Rosario, 2506 La Union",
+                        "phones": ["+63 919 065 6399 - Sales, Services, Parts"],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=GLY-LUN",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=1VvfKa0QqjsJYs_qneCYArMX4STTLjCc&ehbc=2E312F"
+            }
+        ],
+        "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=1VvfKa0QqjsJYs_qneCYArMX4STTLjCc&ehbc=2E312F"
     },
     {
         "brandName": "Haima",
         "logoImage": "haimalogo.jpg",
-        "href": "/haima"
+        "href": "/haima",
+        "banners": ["haimabanner.jpg"],
+        "dealerships": [
+            {
+                "name": "Haima La Union",
+                "href": "/haima-la-union",
+                "logoImage": "haimalaunionlogo.jpg",
+                "banners": ["haimalaunionbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "National Highway, Tabtabungao, Rosario La Union, Philippines",
+                        "phones": [
+                            "+63 919 065 4359 - Sales, Services, Parts",
+                            "+63 917 500 6461 - Sales, Services, Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=HMA-LUN",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=1qvm2sKFonvBJrgpH_QtOmDxfADaLOfU&ehbc=2E312F"
+            },
+            {
+                "name": "Haima Pampanga",
+                "href": "/haima-pampanga",
+                "logoImage": "haimapampangalogo.jpg",
+                "banners": ["haimapampangabanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "Jose Abad Santos Avenue City Of San Fernando, Pampanga, 2000, Philippines",
+                        "phones": [
+                            "+63 918 854 2215 - Sales",
+                            "+63 918 854 2146 - Sales",
+                            "+63 999 885 0919 - Services, Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=HMA-PAM",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=1qvm2sKFonvBJrgpH_QtOmDxfADaLOfU&ehbc=2E312F"
+            }
+        ],
+        "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=1qvm2sKFonvBJrgpH_QtOmDxfADaLOfU&ehbc=2E312F"
     },
     {
         "brandName": "Hyundai",
         "logoImage": "hyundailogo.jpg",
-        "href": "/hyundai"
+        "href": "/hyundai",
+        "banners": ["hyundaibanner.jpg"],
+        "dealerships": [
+            {
+                "name": "Hyundai Baliwag",
+                "href": "/hyundai-baliwag",
+                "logoImage": "hyundaibaliwaglogo.jpg",
+                "banners": ["hyundaibaliwagbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "DRT. Highway, Baliwag, 3006 Bulacan, Philippines",
+                        "phones": [
+                            "+63 918 854 2376 - Sales",
+                            "+63 919 065 6402 - Sales",
+                            "+63 998 584 7987 - Services",
+                            "+63 918 854 2996 - Services",
+                            "+63 918 854 2130 - Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=HYD-BLG",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=11I3S165KwTonddL8Fpm3Il_SjpoysNA&ehbc=2E312F"
+            },
+            {
+                "name": "Hyundai Bataan",
+                "href": "/hyundai-bataan",
+                "logoImage": "hyundaibataanlogo.jpg",
+                "banners": ["hyundaibataanbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "Roman Highway, Culis, Hermosa, Bataan (19.60 mi) Hermosa, Bataan",
+                        "phones": [
+                            "+63 918 854 2256 - Sales, Services, Parts",
+                            "+63 45 981 4411 - Sales, Services, Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=HYD-BAT",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=11I3S165KwTonddL8Fpm3Il_SjpoysNA&ehbc=2E312F"
+            },
+            {
+                "name": "Hyundai Dagupan",
+                "href": "/hyundai-dagupan",
+                "logoImage": "hyundaidagupanlogo.jpg",
+                "banners": ["hyundaidagupanbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "Lucao District, Dagupan City, 2400, Philippines",
+                        "phones": [
+                            "+63 918 854 2714 - Sales",
+                            "+63 918 854 2432 - Services, Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=HYD-DAG",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=11I3S165KwTonddL8Fpm3Il_SjpoysNA&ehbc=2E312F"
+            },
+            {
+                "name": "Hyundai Ilocos Norte",
+                "href": "/hyundai-ilocos-norte",
+                "logoImage": "hyundaiilocoslogo.jpg",
+                "banners": ["hyundaiilocosbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "National Highway, San Nicolas, Ilocos Norte, Philippines",
+                        "phones": [
+                            "+63 918 854 2473 - Sales",
+                            "+63 998 587 8285 - Sales",
+                            "+63 77 670 1839 - Services, Parts",
+                            "+63 918 854 2707 - Services, Parts",
+                            "+63 917 329 2217 - Services, Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=HYD-ILO",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=11I3S165KwTonddL8Fpm3Il_SjpoysNA&ehbc=2E312F"
+            },
+            {
+                "name": "Hyundai I-Space Malolos",
+                "href": "/hyundai-i-space-malolos",
+                "logoImage": "hyundaimaloloslogo.jpg",
+                "banners": ["hyundaimalolosbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "Capitol Building 2 McArthur Highway, Guinhawa, 3000 Malolos, Bulacan",
+                        "phones": ["+63 919 065 0018 - Sales, Services, Parts"],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=HYD-MAL",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=11I3S165KwTonddL8Fpm3Il_SjpoysNA&ehbc=2E312F"
+            },
+            {
+                "name": "Hyundai La Union",
+                "href": "/hyundai-la-union",
+                "logoImage": "hyundailaunionlogo.jpg",
+                "banners": ["hyundailaunionbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "National Highway, Madayegdeg, San Fernando City, La Union, Philippines",
+                        "phones": [
+                            "+63 918 854 2939 - Sales",
+                            "+63 918 854 2969 - Services, Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=HYD-LUN",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=11I3S165KwTonddL8Fpm3Il_SjpoysNA&ehbc=2E312F"
+            },
+            {
+                "name": "Hyundai Marilao",
+                "href": "/hyundai-marilao",
+                "logoImage": "hyundaimarilaologo.jpg",
+                "banners": ["hyundaimarilaobanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "MacArthur Highway, Tabing-Ilog, Marilao, Bulacan",
+                        "phones": ["+63 999 223 0304 - Sales, Services, Parts"],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=HYD-SMMA",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=11I3S165KwTonddL8Fpm3Il_SjpoysNA&ehbc=2E312F"
+            }
+        ],
+        "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=11I3S165KwTonddL8Fpm3Il_SjpoysNA&ehbc=2E312F"
     },
     {
         "brandName": "Jeep",
         "logoImage": "jeeplogo.jpg",
-        "href": "/jeep"
+        "href": "/jeep",
+        "banners": ["jeepbanner.jpg", "jeepbanner2.jpg"],
+        "dealerships": [
+            {
+                "name": "Jeep Clark",
+                "href": "/jeep-clark",
+                "logoImage": "jeepclarklogo.jpg",
+                "banners": ["jeepclarkbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "LGC Automotive Services Bldg MA, Manuel A. Roxas Hwy, Clark Freeport, 2023 Pampanga",
+                        "phones": ["+63 998 590 2658 - Sales, Services, Parts"],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=JEEP-CLR",
+                "mapEmbed": "https://www.google.com/maps/d/embed?mid=1fnuI8ahzPiExxMDNdn-nxb_bUC7aL7o&ehbc=2E312F"
+            },
+            {
+                "name": "Jeep Pampanga",
+                "href": "/jeep-pampanga",
+                "logoImage": "jeeppampangalogo.jpg",
+                "banners": ["jeeppampangabanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "Levy P. Laus Corporate Center Event Centre Blvd LausGroup Complex, Jose Abad Santos Avenue, San Fernando, 2000 Pampanga",
+                        "phones": [
+                            "+63 919 065 0043 - Sales, Services, Parts",
+                            "+63 939 970 7912 - Sales, Services, Parts",
+                            "+63 999 223 0295 - Sales, Services, Parts",
+                            "+63 998 590 2658 - Sales, Services, Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=JEEP-PAM",
+                "mapEmbed": "https://www.google.com/maps/d/embed?mid=1fnuI8ahzPiExxMDNdn-nxb_bUC7aL7o&ehbc=2E312F"
+            }
+        ],
+        "mapEmbed": "https://www.google.com/maps/d/embed?mid=1fnuI8ahzPiExxMDNdn-nxb_bUC7aL7o&ehbc=2E312F"
     },
     {
         "brandName": "Jetour",
         "logoImage": "jetourlogo.jpg",
-        "href": "/jetour"
+        "href": "/jetour",
+        "banners": ["jetourbanner.jpg"],
+        "dealerships": [
+            {
+                "name": "Jetour Calasiao",
+                "href": "/jetour-calasiao",
+                "logoImage": "jetourcalasiaologo.jpg",
+                "banners": ["jetourbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "MacArthur Highway, Calasiao, 2418 Pangasinan",
+                        "phones": [
+                            "+63 918 854 2755 - Sales, Services, Parts",
+                            "+63 998 587 8663 - Sales, Services, Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=JTR-CLS",
+                "mapEmbed": "https://www.google.com/maps/d/embed?mid=130YHf3AfrMIBEsrUZYP7Ow1lA5KQR6k&ehbc=2E312F"
+            },
+            {
+                "name": "Jetour Dau",
+                "href": "/jetour-dau",
+                "logoImage": "jetourdaulogo.jpg",
+                "banners": ["jetourbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "McArthur Highway Corner San Pablo Street, Claro M. Recto, Angeles City, Pampanga",
+                        "phones": [
+                            "+63 918 854 2366 - Sales, Services, Parts",
+                            "+63 999 224 5924 - Sales, Services, Parts",
+                            "+63 918 854 2417 - Sales, Services, Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ],
+                        "email": "jetourdau@lausgroup.com.ph"
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=JTR-DAU",
+                "mapEmbed": "https://www.google.com/maps/d/embed?mid=130YHf3AfrMIBEsrUZYP7Ow1lA5KQR6k&ehbc=2E312F"
+            }
+        ],
+        "mapEmbed": "https://www.google.com/maps/d/embed?mid=130YHf3AfrMIBEsrUZYP7Ow1lA5KQR6k&ehbc=2E312F"
     },
     {
         "brandName": "KIA",
         "logoImage": "kialogo.jpg",
-        "href": "/kia"
+        "href": "/kia",
+        "banners": ["kiabanner.jpg", "kiabanner2.jpg"],
+        "dealerships": [
+            {
+                "name": "Kia Baliwag",
+                "href": "/kia-baliwag",
+                "logoImage": "kiabaliwaglogo.jpg",
+                "banners": ["kiabaliwagbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "DRT Highway, Pagala, Baliuag, 3006 Bulacan, Philippines",
+                        "phones": [
+                            "+63 918 854 2412 - Sales",
+                            "+63 918 854 2487 - Services, Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=KIA-BLG",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=10J_gFndbf26tgtXsp0tGeaHLg4eDzWs&ehbc=2E312F"
+            },
+            {
+                "name": "Kia Clark",
+                "href": "/kia-clark",
+                "logoImage": "kiaclarklogo.jpg",
+                "banners": ["kiaclarkbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "LGC Automotive Services Building, M.A. Roxas Avenue Clark, Pampanga, Philippines",
+                        "phones": [
+                            "+63 998 587 8258 - Sales",
+                            "+63 998 595 5875 - Services, Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=KIA-CLRK",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=10J_gFndbf26tgtXsp0tGeaHLg4eDzWs&ehbc=2E312F"
+            },
+            {
+                "name": "Kia Isabela",
+                "href": "/kia-isabela",
+                "logoImage": "kiaisabelalogo.jpg",
+                "banners": ["kiaisabelabanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "City Road, Dubinan East 3311 Dubinan, Philippines",
+                        "phones": ["+63 919 065 8755 - Sales, Services, Parts"],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=KIA-ISA ",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=10J_gFndbf26tgtXsp0tGeaHLg4eDzWs&ehbc=2E312F"
+            },
+            {
+                "name": "Kia Malolos",
+                "href": "/kia-malolos",
+                "logoImage": "kiamaloloslogo.jpg",
+                "banners": ["kiamalolosbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "Capitol Bldg 2 McArthur Highway, Guinhawa 3000 Malolos, Philippines",
+                        "phones": ["+63 918 854 2412 - Sales, Services, Parts"],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=KIA-MAL",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=10J_gFndbf26tgtXsp0tGeaHLg4eDzWs&ehbc=2E312F"
+            },
+            {
+                "name": "Kia Pampanga",
+                "href": "/kia-pampanga",
+                "logoImage": "kiapampangalogo.jpg",
+                "banners": ["kiapampangabanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "Jose Abad Santos Avenue, City of San Fernando, Pampanga, 2000, Philippines",
+                        "phones": [
+                            "+63 918 854 2756 - Sales, Services, Parts",
+                            "+63 918 854 2310 - Sales, Services, Parts",
+                            "+63 999 881 0984 - After Sales",
+                            "+63 918 854 2105 - After Sales"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=KIA-PAM",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=10J_gFndbf26tgtXsp0tGeaHLg4eDzWs&ehbc=2E312F"
+            },
+            {
+                "name": "Kia Pangasinan",
+                "href": "/kia-pangasinan",
+                "logoImage": "kiapangasinanlogo.jpg",
+                "banners": ["kiapangasinanbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "McArthur Highway, Barangay Ambonao, Calasiao, Pangasinan, Philippines,2418",
+                        "phones": [
+                            "+63 918 854 2456 - Sales, Services, Parts",
+                            "+63 918 854 2410 - Sales, Services, Parts",
+                            "+63 918 854 2378 - After Sales"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=KIA-PAN",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=10J_gFndbf26tgtXsp0tGeaHLg4eDzWs&ehbc=2E312F"
+            }
+        ],
+
+        "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=10J_gFndbf26tgtXsp0tGeaHLg4eDzWs&ehbc=2E312F"
     },
     {
         "brandName": "Lynk & Co",
         "logoImage": "lynklogo.jpg",
-        "href": "/lynk-and-co"
+        "href": "/lynk-and-co",
+        "banners": ["lynkbanner.jpg"],
+        "departments": [
+            {
+                "name": "Contact Number/s",
+                "address": "McArthur Highway, Cor. San Pablo St., Claro M. Recto, Angeles City",
+                "phones": [
+                    "+63 918 854 2943 - Sales, Services, Parts",
+                    "+63 919 065 0048 - Sales, Services, Parts",
+                    "+63 918 854 2111 - Sales, Services, Parts"
+                ],
+                "hours": [
+                    "Monday to Friday: 8:30AM - 5:30PM",
+                    "Saturday: 8:30AM - 5:00PM"
+                ]
+            }
+        ],
+        "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=LYNK-ANG",
+        "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=16fcf_QHQQVUxMDv2KnA425G5fwSN_qY&ehbc=2E312F&noprof=1"
     },
     {
         "brandName": "Mazda",
         "logoImage": "mazdalogo.jpg",
-        "href": "/mazda"
+        "href": "/mazda",
+        "banners": ["mazdabanner.jpg"],
+        "dealerships": [
+            {
+                "name": "Mazda Dagupan",
+                "href": "/mazda-dagupan",
+                "logoImage": "mazdadagupanlogo.jpg",
+                "banners": ["mazdadagupanbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "Lucao District, Dagupan City, 2400, Philippines",
+                        "phones": [
+                            "+63 918 854 2713 - Sales",
+                            "+63 918 854 2380 - Services, Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=MAZ-DAG",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=15P_cjf9LfV7DbPtkMwMxQ6VRlpOxmYY&ehbc=2E312F"
+            },
+            {
+                "name": "Mazda Pampanga",
+                "href": "/mazda-pampanga",
+                "logoImage": "mazdapampangalogo.jpg",
+                "banners": ["mazdapampangabanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "Jose Abad Santos Avenue, City of San Fernando, Pampanga, 2000, Philippines",
+                        "phones": [
+                            "+63 918 854 2711 - Sales",
+                            "+63 918 587 8211 - Operations",
+                            "+63 918 854 2392 - DCRC",
+                            "+63 918 854 2186 - Services, Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=MZD-PAM",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=15P_cjf9LfV7DbPtkMwMxQ6VRlpOxmYY&ehbc=2E312F"
+            },
+            {
+                "name": "Mazda Tarlac",
+                "href": "/mazda-tarlac",
+                "logoImage": "mazdatarlaclogo.jpg",
+                "banners": ["mazdatarlacbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Sales",
+                        "address": "McArthur Highway, San Roque, Tarlac City",
+                        "phones": ["+63 918 854 2302", "+63 45 491 1598"],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    },
+                    {
+                        "name": "Services and Parts",
+                        "address": "McArthur Highway, San Sebastian, Tarlac City, Tarlac, 2300, Philippines",
+                        "phones": ["+63 45 491 1433"],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=MAZ-TAR",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=15P_cjf9LfV7DbPtkMwMxQ6VRlpOxmYY&ehbc=2E312F"
+            },
+            {
+                "name": "Mazda Cabanatuan",
+                "href": "/mazda-cabanatuan",
+                "logoImage": "mazdacabanatuanlogo.jpg",
+                "banners": ["mazdacabanatuanbanner.jpg"],
+                "departments": [],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=MAZ-CAB",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=15P_cjf9LfV7DbPtkMwMxQ6VRlpOxmYY&ehbc=2E312F"
+            }
+        ],
+        "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=15P_cjf9LfV7DbPtkMwMxQ6VRlpOxmYY&ehbc=2E312F"
     },
     {
         "brandName": "MINI",
         "logoImage": "minilogo.jpg",
-        "href": "/mini"
+        "href": "/mini",
+        "banners": ["minibanner.jpg"],
+        "departments": [
+            {
+                "name": "Contact Number/s",
+                "address": "Levy P. Laus Corporate Centre, Event Centre Boulevard, LausGroup Complex, Jose Abad Santos Avenue",
+                "phones": ["+63 919 065 0041 - Sales, Services, Parts"],
+                "hours": [
+                    "Monday to Friday: 8:30AM - 5:30PM",
+                    "Saturday: 8:30AM - 5:00PM"
+                ]
+            }
+        ],
+        "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=MNI-PAM",
+        "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=1050tBjGAzBv1LkaHXd-RYqqO8cwFAl0&ehbc=2E312F"
     },
     {
-        "brandName": "Mitsubishi Motors",
+        "brandName": "Mitsubishi Carworld",
         "logoImage": "mitsubishilogo.jpg",
-        "href": "/mitsubishi-motors"
+        "href": "/mitsubishi-motors",
+        "banners": ["cwbanner.jpg"],
+        "dealerships": [
+            {
+                "name": "Mitsubishi Carworld Malolos",
+                "href": "/carworld-malolos",
+                "logoImage": "cwmaloloslogo.jpg",
+                "banners": ["cwmalolosbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "McArthur Highway, Mabolo, City of Malolos, Bulacan, 3000, Philippines",
+                        "phones": [
+                            "+63 918 854 2610 - Sales",
+                            "+63 918 854 2614 - Sales",
+                            "+63 918 854 2736 - Sales",
+                            "+63 918 854 2611 - Sales",
+                            "+63 918 854 2736 - Services",
+                            "+63 917 569 0242 - Services",
+                            "+63 918 854 2616 - Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=CWI-MAL",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=1ekM7U2pMTcugCfJQ6-EdWSw7rQchBTY&ehbc=2E312F"
+            },
+            {
+                "name": "Mitsubishi Carworld Marilao",
+                "href": "/carworld-marilao",
+                "logoImage": "cwmarilaologo.jpg",
+                "banners": ["cwmarilaobanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "McArthur Highway, Tabing-Ilog, Marilao, Bulacan, 3019, Philippines",
+                        "phones": [
+                            "+63 918 854 2168 - Sales",
+                            "+63 918 854 2716 - Sales",
+                            "+63 998 587 8273 - Sales",
+                            "+63 918 854 2612 - Services, Parts",
+                            "+63 918 854 2764 - Services, Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=CWI-MAR",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=1ekM7U2pMTcugCfJQ6-EdWSw7rQchBTY&ehbc=2E312F"
+            },
+            {
+                "name": "Mitsubishi Carworld Bataan",
+                "href": "/carworld-bataan",
+                "logoImage": "cwbataanlogo.jpg",
+                "banners": ["cwbataanbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "Roman Highway Brgy. Dona, Orani Bataan, Orani, Philippines, 2112",
+                        "phones": ["+63 968 863 1797 - Sales, Services, Parts"],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=CWI-BAT",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=1ekM7U2pMTcugCfJQ6-EdWSw7rQchBTY&ehbc=2E312F"
+            },
+            {
+                "name": "Mitsubishi Carworld Pampanga",
+                "href": "/carworld-pampanga",
+                "logoImage": "cwpampangalogo.jpg",
+                "banners": ["cwpampangabanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "Jose Abad Santos Avenue, City of San Fernando, Pampanga, Philippines 2000",
+                        "phones": [
+                            "+63 949 994 2737 - Sales",
+                            "+63 918 854 2176 - Services, Parts",
+                            "+63 939 984 2153 - CRM",
+                            "+63 919 008 9872 - CRM",
+                            "+63 918 854 2916 - CRM"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=CWI-HO",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=1ekM7U2pMTcugCfJQ6-EdWSw7rQchBTY&ehbc=2E312F"
+            },
+            {
+                "name": "Mitsubishi Carworld Tarlac",
+                "href": "/carworld-tarlac",
+                "logoImage": "cwtarlaclogo.jpg",
+                "banners": ["cwtarlacbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "McArthur Highway, San Roque, Tarlac City, Tarlac, 2300, Philippines (beside SM Tarlac)",
+                        "phones": [
+                            "+63 918 854 2792 - Sales",
+                            "+63 918 854 2245 - Services, Parts",
+                            "+63 918 854 2922 - CRM"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=CWI-TAR",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=1ekM7U2pMTcugCfJQ6-EdWSw7rQchBTY&ehbc=2E312F"
+            },
+            {
+                "name": "Mitsubishi Carworld Subic",
+                "href": "/carworld-subic",
+                "logoImage": "cwsubiclogo.jpg",
+                "banners": ["cwsubicbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "Lot C-8 Subic Gateway Park, Phase I Commercial Area, Rizal Highway, Subic Freeport Zone 2200, Philippines",
+                        "phones": [
+                            "+63 918 854 2194 - Sales",
+                            "+63 918 854 2296 - Services, Parts",
+                            "+63 918 854 2194 - CRM"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=CWI-SUB",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=1ekM7U2pMTcugCfJQ6-EdWSw7rQchBTY&ehbc=2E312F"
+            }
+        ],
+        "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=1ekM7U2pMTcugCfJQ6-EdWSw7rQchBTY&ehbc=2E312F"
     },
     {
         "brandName": "Omoda Jaecoo",
         "logoImage": "omodalogo.png",
-        "href": "/omoda-jaecoo"
+        "href": "/omoda-jaecoo",
+        "banners": ["omodabanner.png"],
+        "dealerships": [
+            {
+                "name": "Omoda & Jaecoo Clark",
+                "href": "/omoda-and-jaecoo-clark",
+                "logoImage": "omodaclarklogo.png",
+                "banners": ["omodabanner.png"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "Laus Automotive Services Building, M.A Roxas Highway, Clark Freeport Zone",
+                        "phones": ["+63 919 062 0753 - Sales, Services, Parts"],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=OJPH-CLRK",
+                "mapEmbed": "https://www.google.com/maps/d/embed?mid=1BoQj4vxtIPckiwnHf8Tk1a8nNXB6XY8&ehbc=2E312F"
+            },
+            {
+                "name": "Omoda & Jaecoo San Fernando",
+                "href": "/omoda-and-jaecoo-san-fernando",
+                "logoImage": "omodasanfernandologo.png",
+                "banners": ["omodabanner.png"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "Jose Abad Santos Avenue, City of San Fernando, Pampanga",
+                        "phones": [
+                            "+63 918 854 2215 - Sales, Services, Parts",
+                            "+63 918 854 2945 - Sales, Services, Parts",
+                            "+63 999 885 0919 - Services",
+                            "+63 918 854 2975 - Services",
+                            "+63 998 591 5541 - Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=OJPH-CLRK",
+                "mapEmbed": "https://www.google.com/maps/d/embed?mid=1BoQj4vxtIPckiwnHf8Tk1a8nNXB6XY8&ehbc=2E312F"
+            }
+        ],
+        "mapEmbed": "https://www.google.com/maps/d/embed?mid=1BoQj4vxtIPckiwnHf8Tk1a8nNXB6XY8&ehbc=2E312F"
     },
     {
         "brandName": "Peugeot",
         "logoImage": "peugeotlogo.jpg",
-        "href": "/peugeot"
+        "href": "/peugeot",
+        "banners": ["peugeotautobanner.jpg"],
+        "departments": [
+            {
+                "name": "Contact Number/s",
+                "address": "Levy P. Laus Corporate Centre, Event Centre Boulevard, LausGroup Complex JASA, City of San Fernando, Pampanga",
+                "phones": [
+                    "+63 918 854 2950 - Sales, Services, Parts",
+                    "+63 45 981 7398 - Sales, Services, Parts"
+                ],
+                "hours": [
+                    "Monday to Friday: 8:30AM - 5:30PM",
+                    "Saturday: 8:30AM - 5:00PM"
+                ]
+            }
+        ],
+        "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=PGT-HO",
+        "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=1N76Pz0jfFzoMcFLlWpi9pF_985Ax6aw&ehbc=2E312F"
     },
     {
         "brandName": "Suzuki",
         "logoImage": "suzukilogo.jpg",
-        "href": "/suzuki"
+        "href": "/suzuki",
+        "banners": ["suzukibanner.png"],
+        "dealerships": [
+            {
+                "name": "Suzuki Auto San Fernando",
+                "href": "/suzuki-san-fernando",
+                "logoImage": "suzukisanfernandologo.jpg",
+                "banners": ["suzukisanfernandobanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "Jose Abad Santos Avenue, City of San Fernando, Pampanga, 2000, Philippines",
+                        "phones": [
+                            "+63 918 854 2232 - Sales",
+                            "+63 918 854 2242 - Services, Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=SUZ-PAM",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=1Andvw2j-wFdtB1svIjCSSYMCtG2gG9o&ehbc=2E312F"
+            },
+            {
+                "name": "Suzuki Auto Clark Satellite",
+                "href": "/suzuki-clark-satellite",
+                "logoImage": "suzukiclarklogo.jpg",
+                "banners": ["suzukiclarkbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "LGC Automotive Services Bldg., M.A. Roxas Highway, Clark Freeport Zone 2009 Clark, Philippines",
+                        "phones": ["+63 918 854 2232 - Sales, Services, Parts"],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=SUZ-CLRK",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=1Andvw2j-wFdtB1svIjCSSYMCtG2gG9o&ehbc=2E312F"
+            },
+            {
+                "name": "Suzuki Auto Ilocos Norte",
+                "href": "/suzuki-ilocos-norte",
+                "logoImage": "suzukiilocoslogo.jpg",
+                "banners": ["suzukibanner.png"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "LGC Automotive Services Bldg., M.A. Roxas Highway, Clark Freeport Zone 2009 Clark, Philippines",
+                        "phones": ["+63 939 925 4758 - Sales, Services, Parts"],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=SUZ-ILO",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=1Andvw2j-wFdtB1svIjCSSYMCtG2gG9o&ehbc=2E312F"
+            },
+            {
+                "name": "Suzuki Auto Bataan",
+                "href": "/suzuki-bataan",
+                "logoImage": "suzukibataanlogo.jpg",
+                "banners": ["suzukibataanbanner.jpg"],
+                "departments": [
+                    {
+                        "name": "Contact Number/s",
+                        "address": "Mac Arthur Highway, Palihan, Hermosa Bataan, 2111",
+                        "phones": ["+63 918 854 2750 - Sales, Services, Parts"],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
+                "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=SUZ-BAT",
+                "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=1Andvw2j-wFdtB1svIjCSSYMCtG2gG9o&ehbc=2E312F"
+            }
+        ],
+        "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=1Andvw2j-wFdtB1svIjCSSYMCtG2gG9o&ehbc=2E312F"
     }
 ]
