@@ -96,7 +96,7 @@ export default function AboutFounder() {
                 type="profile"
             />
             <Header />
-            <main className="w-full max-w-full font-['Barlow'] text-neutral-900">
+            <main className="w-full max-w-full text-neutral-900">
                 <HeroBanner slides={HERO_SLIDES} />
 
                 {/* Title and introduction */}
@@ -104,7 +104,7 @@ export default function AboutFounder() {
                     <p className="text-sm font-semibold uppercase tracking-widest text-red-600">
                         About us
                     </p>
-                    <h1 className="mt-2 font-['Barlow_Condensed'] text-4xl font-bold uppercase leading-tight md:text-5xl">
+                    <h1 className="mt-2 text-4xl font-bold uppercase leading-tight md:text-5xl">
                         About the Founder
                     </h1>
                     <p className="mt-8 max-w-4xl text-xl leading-relaxed text-neutral-800 lg:text-2xl">
@@ -119,7 +119,7 @@ export default function AboutFounder() {
                 {/* His story */}
                 <section className="bg-neutral-100 py-12 lg:py-20">
                     <div className="container mx-auto px-4">
-                        <h2 className="font-['Barlow_Condensed'] text-4xl font-bold uppercase lg:text-5xl">
+                        <h2 className="text-4xl font-bold uppercase lg:text-5xl">
                             His Story
                         </h2>
 
@@ -134,7 +134,7 @@ export default function AboutFounder() {
                                     <p className="text-sm font-bold uppercase tracking-widest text-red-600">
                                         {item.label}
                                     </p>
-                                    <h3 className="mt-1 font-['Barlow_Condensed'] text-2xl font-bold uppercase lg:text-3xl">
+                                    <h3 className="mt-1 text-2xl font-bold uppercase lg:text-3xl">
                                         {item.title}
                                     </h3>
                                     <p className="mt-3 max-w-3xl leading-relaxed text-neutral-700 lg:text-lg">
@@ -152,7 +152,7 @@ export default function AboutFounder() {
                         <p className="text-sm font-semibold uppercase tracking-widest text-red-500">
                             Recognition
                         </p>
-                        <h2 className="mt-2 font-['Barlow_Condensed'] text-4xl font-bold uppercase lg:text-5xl">
+                        <h2 className="mt-2 text-4xl font-bold uppercase lg:text-5xl">
                             Prestigious Awards
                         </h2>
 
@@ -162,7 +162,7 @@ export default function AboutFounder() {
                                     key={award.title}
                                     className="border-t-4 border-red-600 bg-white/5 p-6"
                                 >
-                                    <p className="font-['Barlow_Condensed'] text-3xl font-bold text-red-500">
+                                    <p className="text-3xl font-bold text-red-500">
                                         {award.year}
                                     </p>
                                     <h3 className="mt-2 text-lg font-semibold leading-snug">

@@ -110,7 +110,6 @@ const reasons = [
 ];
 
 // Shared class strings (kept here so the JSX below stays readable)
-const display = "font-['Barlow_Condensed']";
 const focusRing =
     "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-600";
 const btnBase = `inline-flex items-center justify-center gap-2 rounded-sm px-5 py-3 text-sm font-semibold transition-colors ${focusRing}`;
@@ -155,7 +154,7 @@ export default function Home() {
                     <div className="border-t-4 border-red-600 bg-black text-white">
                         <div className="container mx-auto flex flex-col items-center gap-6 px-4 py-8 text-center md:flex-row md:justify-center md:py-9 md:text-left">
                             <p
-                                className={`${display} text-3xl font-bold italic leading-tight md:text-4xl`}
+                                className="text-3xl font-bold italic leading-tight md:text-4xl"
                             >
                                 A Passion for Cars &amp; Customer Care.
                             </p>
@@ -181,7 +180,7 @@ export default function Home() {
                                 <div className="text-center">
                                     <h3
                                         id={`brands-${section.id}`}
-                                        className={`${display} text-3xl font-bold md:text-4xl uppercase`}
+                                        className="text-3xl font-bold md:text-4xl uppercase"
                                     >
                                         {section.title}
                                     </h3>
@@ -236,7 +235,7 @@ export default function Home() {
                                 <div className="flex flex-1 flex-col justify-between gap-4 p-6 sm:flex-row sm:items-end">
                                     <div>
                                         <h3
-                                            className={`${display} text-2xl font-bold`}
+                                            className="text-2xl font-bold"
                                         >
                                             {promo.title}
                                         </h3>
@@ -270,7 +269,7 @@ export default function Home() {
 
                     <div className="container relative mx-auto px-4 py-16 md:py-24">
                         <h2
-                            className={`${display} text-center text-4xl font-bold leading-none md:text-5xl`}
+                            className="text-center text-4xl font-bold leading-none md:text-5xl"
                         >
                             Why choose us
                         </h2>
@@ -288,7 +287,7 @@ export default function Home() {
                                             aria-hidden="true"
                                         />
                                         <h3
-                                            className={`${display} text-2xl font-bold`}
+                                            className="text-2xl font-bold"
                                         >
                                             {title}
                                         </h3>
@@ -310,7 +309,7 @@ export default function Home() {
                         </div>
 
                         <div className="mt-14 flex flex-col items-center gap-5 border-t border-white/25 pt-8 text-center sm:flex-row sm:justify-between sm:text-left">
-                            <p className={`${display} text-2xl font-semibold`}>
+                            <p className="text-2xl font-semibold">
                                 Talk to a LausGroup dealership today.
                             </p>
                             <div className="flex flex-wrap justify-center gap-3">

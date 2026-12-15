@@ -63,7 +63,7 @@ export default function AffiliatePage() {
                 image={bannerUrl || affiliate.logo || undefined}
             />
             <Header />
-            <main className="w-full max-w-full bg-neutral-100 font-['Barlow'] text-neutral-900">
+            <main className="w-full max-w-full bg-neutral-100 text-neutral-900">
                 {/* Page header */}
                 <section className="relative overflow-hidden border-b-4 border-red-600 bg-neutral-950 bg-[linear-gradient(115deg,transparent_62%,rgba(220,38,38,0.2)_62%,rgba(220,38,38,0.2)_70%,transparent_70%)] text-white">
                     <div className="container mx-auto px-4 pb-14 pt-10 md:pb-20 md:pt-14">
@@ -96,7 +96,7 @@ export default function AffiliatePage() {
                         <p className="mt-8 inline-block rounded-full bg-red-600 px-3 py-1 text-xs font-bold uppercase tracking-wide">
                             {affiliate.category}
                         </p>
-                        <h1 className="mt-4 font-['Barlow_Condensed'] text-5xl font-bold uppercase leading-none md:text-7xl">
+                        <h1 className="mt-4 text-5xl font-bold uppercase leading-none md:text-7xl">
                             {affiliate.brandName}
                         </h1>
                     </div>
@@ -114,7 +114,7 @@ export default function AffiliatePage() {
                                     className="max-h-full max-w-full object-contain mix-blend-multiply"
                                 />
                             ) : (
-                                <span className="text-center font-['Barlow_Condensed'] text-3xl font-bold">
+                                <span className="text-center text-3xl font-bold">
                                     {affiliate.brandName}
                                 </span>
                             )}
@@ -127,7 +127,7 @@ export default function AffiliatePage() {
                                 {/* Address */}
                                 {ADDRESSES.length > 0 && (
                                     <div className="p-6">
-                                        <h2 className="flex items-center gap-2 font-['Barlow_Condensed'] text-xl font-bold uppercase">
+                                        <h2 className="flex items-center gap-2 text-xl font-bold uppercase">
                                             <MapPin
                                                 className="h-5 w-5 text-red-600"
                                                 aria-hidden="true"
@@ -170,7 +170,7 @@ export default function AffiliatePage() {
                                 {/* Contacts: every number is tappable on phones */}
                                 {contacts.length > 0 && (
                                     <div className="p-6">
-                                        <h2 className="flex items-center gap-2 font-['Barlow_Condensed'] text-xl font-bold uppercase">
+                                        <h2 className="flex items-center gap-2 text-xl font-bold uppercase">
                                             <Phone
                                                 className="h-5 w-5 text-red-600"
                                                 aria-hidden="true"
@@ -237,7 +237,7 @@ export default function AffiliatePage() {
                                 bannerUrl ? "mt-6" : ""
                             }`}
                         >
-                            <h2 className="font-['Barlow_Condensed'] text-3xl font-bold uppercase md:text-4xl md:text-center">
+                            <h2 className="text-3xl font-bold uppercase md:text-4xl md:text-center">
                                 About {affiliate.brandName}
                             </h2>
 
@@ -248,7 +248,7 @@ export default function AffiliatePage() {
                                             // Small heading
                                             <h3
                                                 key={line}
-                                                className="pt-4 font-['Barlow_Condensed'] text-2xl font-bold text-neutral-900"
+                                                className="pt-4 text-2xl font-bold text-neutral-900"
                                             >
                                                 {line.slice(3)}
                                             </h3>
@@ -308,7 +308,7 @@ export default function AffiliatePage() {
                 {OTHER_AFFILIATES.length > 0 && (
                     <section className="border-t border-neutral-200 bg-white py-12 md:py-16">
                         <div className="container mx-auto px-4">
-                            <h2 className="text-center font-['Barlow_Condensed'] text-3xl font-bold uppercase md:text-4xl">
+                            <h2 className="text-center text-3xl font-bold uppercase md:text-4xl">
                                 More from {affiliate.category}
                             </h2>
 

@@ -146,7 +146,7 @@ export default function AutomotivePage() {
                                         </span>
 
                                         {/* Name under the image */}
-                                        <span className="mt-auto border-t border-neutral-200 px-4 py-3 text-center font-semibold text-neutral-700 transition-colors group-hover:bg-red-600 group-hover:text-white">
+                                        <span className="flex flex-1 items-center justify-center border-t border-neutral-200 px-4 py-3 text-center font-semibold text-neutral-700 transition-colors group-hover:bg-red-600 group-hover:text-white">
                                             {item.name}
                                         </span>
                                     </a>

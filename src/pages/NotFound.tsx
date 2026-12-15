@@ -19,12 +19,12 @@ export default function NotFound() {
                 noindex
             />
             <Header />
-            <main className="w-full max-w-full bg-neutral-100 font-['Barlow'] text-neutral-900">
+            <main className="w-full max-w-full bg-neutral-100 text-neutral-900">
                 <section className="container mx-auto flex flex-col items-center px-4 py-20 text-center lg:py-32">
-                    <p className="font-['Barlow_Condensed'] text-8xl font-bold leading-none text-red-600 lg:text-9xl">
+                    <p className="text-8xl font-bold leading-none text-red-600 lg:text-9xl">
                         404
                     </p>
-                    <h1 className="mt-4 font-['Barlow_Condensed'] text-4xl font-bold uppercase md:text-5xl">
+                    <h1 className="mt-4 text-4xl font-bold uppercase md:text-5xl">
                         Page Not Found
                     </h1>
                     <p className="mt-6 max-w-xl text-lg leading-relaxed text-neutral-600">

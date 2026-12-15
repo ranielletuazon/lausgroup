@@ -73,7 +73,7 @@ export default function Motorbikes() {
                                     </span>
 
                                     {/* Name under the logo */}
-                                    <span className="mt-auto border-t border-neutral-200 px-3 py-2.5 text-center text-sm font-semibold text-neutral-700 transition-colors group-hover:bg-red-600 group-hover:text-white">
+                                    <span className="flex flex-1 items-center justify-center border-t border-neutral-200 px-3 py-2.5 text-center text-sm font-semibold text-neutral-700 transition-colors group-hover:bg-red-600 group-hover:text-white">
                                         {dealership.brandName}
                                     </span>
                                 </a>

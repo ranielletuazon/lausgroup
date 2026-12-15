@@ -63,7 +63,7 @@ export default function NewsEvents() {
                 description="The latest news, launches and events from LausGroup of Companies and its dealerships."
             />
             <Header />
-            <main className="w-full max-w-full bg-neutral-100 font-['Barlow'] text-neutral-900">
+            <main className="w-full max-w-full bg-neutral-100 text-neutral-900">
                 {/* Page header */}
                 <section className="relative overflow-hidden border-b-4 border-red-600 bg-neutral-950 bg-[linear-gradient(115deg,transparent_62%,rgba(220,38,38,0.2)_62%,rgba(220,38,38,0.2)_70%,transparent_70%)] text-white">
                     <div className="container mx-auto px-4 pb-14 pt-10 md:pb-20 md:pt-14">
@@ -84,7 +84,7 @@ export default function NewsEvents() {
                             </ol>
                         </nav>
 
-                        <h1 className="mt-8 font-['Barlow_Condensed'] text-5xl font-bold uppercase leading-none md:text-7xl">
+                        <h1 className="mt-8 text-5xl font-bold uppercase leading-none md:text-7xl">
                             News and events
                         </h1>
                     </div>
@@ -143,7 +143,7 @@ export default function NewsEvents() {
                         {/* No posts match the filters */}
                         {shownPosts.length === 0 && (
                             <div className="mt-6 rounded-md bg-white px-6 py-16 text-center ring-1 ring-neutral-200">
-                                <p className="font-['Barlow_Condensed'] text-2xl font-bold">
+                                <p className="text-2xl font-bold">
                                     No posts match these filters yet.
                                 </p>
                                 <button
@@ -164,14 +164,24 @@ export default function NewsEvents() {
                             {shownPosts.map((post) => (
                                 <li key={post.href}>
                                     <article className="group relative overflow-hidden rounded-md bg-white shadow-sm ring-1 ring-neutral-200 transition-shadow duration-300 focus-within:ring-2 focus-within:ring-red-600 hover:shadow-xl">
-                                        <div className="aspect-[16/9] overflow-hidden bg-neutral-200">
+                                        <div className="relative aspect-[16/9] overflow-hidden bg-neutral-900">
                                             {post.thumbnailUrl ? (
-                                                <img
-                                                    src={post.thumbnailUrl}
-                                                    alt=""
-                                                    loading="lazy"
-                                                    className="h-full w-full bg-black/50 object-contain transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none"
-                                                />
+                                                <>
+                                                    {/* Blurred copy fills the sides of narrow photos */}
+                                                    <img
+                                                        src={post.thumbnailUrl}
+                                                        alt=""
+                                                        aria-hidden="true"
+                                                        loading="lazy"
+                                                        className="absolute inset-0 h-full w-full scale-110 object-cover opacity-60 blur-2xl"
+                                                    />
+                                                    <img
+                                                        src={post.thumbnailUrl}
+                                                        alt=""
+                                                        loading="lazy"
+                                                        className="relative h-full w-full object-contain transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none"
+                                                    />
+                                                </>
                                             ) : (
                                                 <div className="grid h-full w-full place-items-center text-neutral-400">
                                                     <ImageIcon
@@ -212,7 +222,7 @@ export default function NewsEvents() {
                                                 </ul>
                                             </div>
 
-                                            <h2 className="mt-3 font-['Barlow_Condensed'] text-3xl font-bold leading-tight transition-colors group-hover:text-red-600">
+                                            <h2 className="mt-3 text-3xl font-bold leading-tight transition-colors group-hover:text-red-600">
                                                 {post.title}
                                             </h2>
                                             <p className="mt-3 line-clamp-3 leading-relaxed text-neutral-600">
@@ -261,7 +271,7 @@ export default function NewsEvents() {
                     <aside className="space-y-6 lg:sticky lg:top-20 lg:self-start">
                         {/* Recent posts */}
                         <div className="rounded-md bg-white p-6 ring-1 ring-neutral-200">
-                            <h2 className="border-b-2 border-red-600 pb-3 font-['Barlow_Condensed'] text-2xl font-bold uppercase">
+                            <h2 className="border-b-2 border-red-600 pb-3 text-2xl font-bold uppercase">
                                 Recent posts
                             </h2>
                             <ul className="mt-2 divide-y divide-neutral-200">
@@ -288,7 +298,7 @@ export default function NewsEvents() {
 
                         {/* Archives */}
                         <div className="rounded-md bg-white p-6 ring-1 ring-neutral-200">
-                            <h2 className="border-b-2 border-red-600 pb-3 font-['Barlow_Condensed'] text-2xl font-bold uppercase">
+                            <h2 className="border-b-2 border-red-600 pb-3 text-2xl font-bold uppercase">
                                 Archives
                             </h2>
                             <select

@@ -195,7 +195,7 @@ export default function Header() {
         // On desktop it moves up by the height of the dark area (2.5rem + 6rem = 8.5rem),
         // so only the gray menu bar stays on screen while scrolling.
         <header
-            className={`sticky top-0 z-50 font-['Barlow'] transition-shadow duration-300 xl:-top-[8.5rem] ${
+            className={`sticky top-0 z-50 transition-shadow duration-300 xl:-top-[8.5rem] ${
                 scrolled ? "shadow-lg shadow-black/20" : ""
             }`}
         >
@@ -386,7 +386,7 @@ export default function Header() {
                                                 <div className="container mx-auto grid grid-cols-[15rem_1fr] gap-12 px-4 py-10">
                                                     {/* Left: title and description */}
                                                     <div>
-                                                        <p className="font-['Barlow_Condensed'] text-3xl font-bold uppercase leading-none">
+                                                        <p className="text-3xl font-bold uppercase leading-none">
                                                             {item.label}
                                                         </p>
                                                         <p className="mt-3 text-sm leading-relaxed text-neutral-600">
@@ -443,7 +443,7 @@ export default function Header() {
                                                                                 group.heading
                                                                             }
                                                                         >
-                                                                            <p className="mb-2 border-b border-neutral-200 pb-2 font-['Barlow_Condensed'] text-xl font-bold uppercase">
+                                                                            <p className="mb-2 border-b border-neutral-200 pb-2 text-xl font-bold uppercase">
                                                                                 {
                                                                                     group.heading
                                                                                 }
@@ -631,7 +631,7 @@ export default function Header() {
                                                                         }
                                                                         className="mb-4 last:mb-0"
                                                                     >
-                                                                        <p className="mb-1 font-['Barlow_Condensed'] text-lg font-bold uppercase text-neutral-900">
+                                                                        <p className="mb-1 text-lg font-bold uppercase text-neutral-900">
                                                                             {
                                                                                 group.heading
                                                                             }

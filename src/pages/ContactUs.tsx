@@ -13,7 +13,7 @@ export default function ContactUs() {
                 description="Get in touch with LausGroup of Companies in San Fernando, Pampanga. Find our address, phone numbers and contact form."
             />
             <Header />
-            <main className="w-full max-w-full bg-neutral-100 font-['Barlow'] text-neutral-900">
+            <main className="w-full max-w-full bg-neutral-100 text-neutral-900">
                 {/* Page header */}
                 <section className="relative overflow-hidden border-b-4 border-red-600 bg-neutral-950 bg-[linear-gradient(115deg,transparent_62%,rgba(220,38,38,0.2)_62%,rgba(220,38,38,0.2)_70%,transparent_70%)] text-white">
                     <div className="container mx-auto px-4 pb-18 pt-10 md:pb-20 md:pt-14">

@@ -57,7 +57,7 @@ export default function CompanyProfile() {
                 description="The history of LausGroup of Companies, its businesses across automotive, food, real estate, hotels and media, and the people behind them."
             />
             <Header />
-            <main className="w-full max-w-full font-['Barlow'] text-neutral-900">
+            <main className="w-full max-w-full text-neutral-900">
                 {/* Page header */}
                 <section className="relative overflow-hidden border-b-4 border-red-600 bg-neutral-950 bg-[linear-gradient(115deg,transparent_62%,rgba(220,38,38,0.2)_62%,rgba(220,38,38,0.2)_70%,transparent_70%)] text-white">
                     <div className="container mx-auto px-4 pb-14 pt-10 md:pb-20 md:pt-14">
@@ -87,7 +87,7 @@ export default function CompanyProfile() {
                             </ol>
                         </nav>
 
-                        <h1 className="mt-8 font-['Barlow_Condensed'] text-5xl font-bold leading-none md:text-7xl">
+                        <h1 className="mt-8 text-5xl font-bold leading-none md:text-7xl">
                             Company Profile
                         </h1>
                     </div>
@@ -205,7 +205,7 @@ export default function CompanyProfile() {
                         >
                             <h2
                                 id="automotive-heading"
-                                className="font-['Barlow_Condensed'] text-3xl font-bold leading-tight md:text-4xl"
+                                className="text-3xl font-bold leading-tight md:text-4xl"
                             >
                                 LausGroup: Over 4 decades of automotive
                                 dealership excellence
@@ -274,7 +274,7 @@ export default function CompanyProfile() {
                         >
                             <h2
                                 id="cg-heading"
-                                className="font-['Barlow_Condensed'] text-3xl font-bold leading-tight md:text-4xl"
+                                className="text-3xl font-bold leading-tight md:text-4xl"
                             >
                                 Corporate Guarantee: 25 years of unparalleled
                                 customer care
@@ -342,7 +342,7 @@ export default function CompanyProfile() {
                         >
                             <h2
                                 id="legacy-heading"
-                                className="font-['Barlow_Condensed'] text-3xl font-bold leading-tight md:text-4xl"
+                                className="text-3xl font-bold leading-tight md:text-4xl"
                             >
                                 Enduring legacy of countryside development
                             </h2>
@@ -425,7 +425,7 @@ export default function CompanyProfile() {
                                     className="h-8 w-8 text-red-600"
                                     aria-hidden="true"
                                 />
-                                <blockquote className="mt-3 font-['Barlow_Condensed'] text-2xl font-semibold leading-snug text-neutral-900 md:text-3xl">
+                                <blockquote className="mt-3 text-2xl font-semibold leading-snug text-neutral-900 md:text-3xl">
                                     “The LausGroup wouldn’t be where it is today
                                     if not for the hard work and dedication of
                                     all our team members who have been with us
@@ -461,7 +461,7 @@ export default function CompanyProfile() {
                         >
                             <h2
                                 id="about-heading"
-                                className="font-['Barlow_Condensed'] text-3xl font-bold leading-tight md:text-4xl"
+                                className="text-3xl font-bold leading-tight md:text-4xl"
                             >
                                 About LausGroup of Companies
                             </h2>

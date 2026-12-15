@@ -39,7 +39,7 @@ export default function FoodGroupPage() {
                 image={bannerUrl || restaurant.logo || undefined}
             />
             <Header />
-            <main className="w-full max-w-full bg-neutral-100 font-['Barlow'] text-neutral-900">
+            <main className="w-full max-w-full bg-neutral-100 text-neutral-900">
                 {/* ===== Banner with the name on top (dark band when there's no banner) ===== */}
                 <section className="relative overflow-hidden border-b-4 border-red-600 bg-neutral-950 text-white">
                     {bannerUrl && (
@@ -91,7 +91,7 @@ export default function FoodGroupPage() {
                         <p className="mt-6 inline-block self-start rounded-full bg-red-600 px-3 py-1 text-xs font-bold uppercase tracking-wide">
                             {restaurant.category}
                         </p>
-                        <h1 className="mt-4 font-['Barlow_Condensed'] text-5xl font-bold uppercase leading-none drop-shadow md:text-7xl">
+                        <h1 className="mt-4 text-5xl font-bold uppercase leading-none drop-shadow md:text-7xl">
                             {restaurant.brandName}
                         </h1>
                         {branches.length > 0 && (
@@ -115,14 +115,14 @@ export default function FoodGroupPage() {
                                     className="max-h-full max-w-full object-contain mix-blend-multiply"
                                 />
                             ) : (
-                                <span className="text-center font-['Barlow_Condensed'] text-3xl font-bold">
+                                <span className="text-center text-3xl font-bold">
                                     {restaurant.brandName}
                                 </span>
                             )}
                         </div>
 
                         <div className="md:border-l md:border-neutral-200 md:pl-10">
-                            <h2 className="font-['Barlow_Condensed'] text-3xl font-bold uppercase md:text-4xl">
+                            <h2 className="text-3xl font-bold uppercase md:text-4xl">
                                 About {restaurant.brandName}
                             </h2>
 
@@ -133,7 +133,7 @@ export default function FoodGroupPage() {
                                             // Small heading
                                             <h3
                                                 key={line}
-                                                className="pt-2 font-['Barlow_Condensed'] text-2xl font-bold text-neutral-900"
+                                                className="pt-2 text-2xl font-bold text-neutral-900"
                                             >
                                                 {line.slice(3)}
                                             </h3>
@@ -167,7 +167,7 @@ export default function FoodGroupPage() {
 
                 {/* ===== Branches ===== */}
                 <section className="container mx-auto px-4 pb-10 md:pb-14">
-                    <h2 className="flex items-center gap-3 font-['Barlow_Condensed'] text-3xl font-bold uppercase md:text-4xl">
+                    <h2 className="flex items-center gap-3 text-3xl font-bold uppercase md:text-4xl">
                         Our branches
                     </h2>
 
@@ -178,7 +178,7 @@ export default function FoodGroupPage() {
                                     key={branch.name}
                                     className="flex flex-col rounded-md border-l-4 border-red-600 bg-white p-6 shadow-sm ring-1 ring-neutral-200"
                                 >
-                                    <h3 className="font-['Barlow_Condensed'] text-2xl font-bold leading-tight">
+                                    <h3 className="text-2xl font-bold leading-tight">
                                         {branch.name}
                                     </h3>
 
@@ -248,7 +248,7 @@ export default function FoodGroupPage() {
                 {/* ===== Map of all branches ===== */}
                 {mapEmbed && (
                     <section className="container mx-auto px-4 pb-10 md:pb-14">
-                        <h2 className="font-['Barlow_Condensed'] text-3xl font-bold uppercase md:text-4xl">
+                        <h2 className="text-3xl font-bold uppercase md:text-4xl">
                             Find a branch near you
                         </h2>
                         <div className="mt-6 overflow-hidden rounded-md bg-white shadow-sm ring-1 ring-neutral-200">
@@ -268,7 +268,7 @@ export default function FoodGroupPage() {
                 {OTHER_RESTAURANTS.length > 0 && (
                     <section className="border-t border-neutral-200 bg-white py-12 md:py-16">
                         <div className="container mx-auto px-4">
-                            <h2 className="text-center font-['Barlow_Condensed'] text-3xl font-bold uppercase md:text-4xl">
+                            <h2 className="text-center text-3xl font-bold uppercase md:text-4xl">
                                 More from the food group
                             </h2>
 

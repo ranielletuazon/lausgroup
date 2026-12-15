@@ -58,7 +58,7 @@ export default function Footer() {
     };
 
     return (
-        <footer className="border-t-4 border-red-600 bg-neutral-900 font-['Barlow'] text-neutral-400">
+        <footer className="border-t-4 border-red-600 bg-neutral-900 text-neutral-400">
             <div className="container mx-auto px-4 py-14 md:py-16">
                 <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1.6fr] lg:gap-10">
                     {/* Logo, tagline and socials */}
@@ -74,7 +74,7 @@ export default function Footer() {
                                 className="h-12 w-auto"
                             />
                         </a>
-                        <p className="mt-5 font-['Barlow_Condensed'] text-2xl font-bold italic leading-tight text-white">
+                        <p className="mt-5 text-2xl font-bold italic leading-tight text-white">
                             A Passion for Cars &amp; Customer Care.
                         </p>
 
@@ -108,7 +108,7 @@ export default function Footer() {
 
                     {/* Explore */}
                     <nav aria-label="Explore">
-                        <h2 className="font-['Barlow_Condensed'] text-xl font-bold text-white">
+                        <h2 className="text-xl font-bold text-white">
                             Explore
                         </h2>
                         <ul className="mt-4 space-y-3">
@@ -127,7 +127,7 @@ export default function Footer() {
 
                     {/* Brands and services */}
                     <nav aria-label="Brands and Services">
-                        <h2 className="font-['Barlow_Condensed'] text-xl font-bold text-white">
+                        <h2 className="text-xl font-bold text-white">
                             Brands and Services
                         </h2>
                         <ul className="mt-4 space-y-3">
@@ -146,7 +146,7 @@ export default function Footer() {
 
                     {/* Address and map */}
                     <div className="sm:col-span-2 lg:col-span-1">
-                        <h2 className="font-['Barlow_Condensed'] text-xl font-bold text-white">
+                        <h2 className="text-xl font-bold text-white">
                             Visit Us
                         </h2>
                         <div className="mt-4 flex items-start gap-3">
