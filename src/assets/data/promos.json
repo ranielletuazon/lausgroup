@@ -1,0 +1,315 @@
+[
+    {
+        "title": "New Year Ahead, Fresh Roads to Tread. Make the Switch to Change.",
+        "brand": "Changhe",
+        "image": ["pc solo.jpg", "q7.jpg", "TT.jpg"],
+        "places": ["/changhe-la-union"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "Drive Into Stories You'll Tell",
+        "brand": "Chery",
+        "image": [
+            "grandtour-copy.jpg",
+            "cross-copy.png",
+            "Artboard-1-copy.jpg"
+        ],
+        "places": ["/chery"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "Built for Bright Days",
+        "brand": "Chevrolet",
+        "image": [
+            "CAPPHEV.jpg",
+            "CAPEV.jpg",
+            "CAP.jpg",
+            "SPARK.jpg",
+            "GROOVE.jpg"
+        ],
+        "places": ["/chevrolet-baguio"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "Built for Bright Days",
+        "brand": "Chevrolet",
+        "image": [
+            "phev.jpg",
+            "groove-1.jpg",
+            "cap-1.jpg",
+            "tahoe.jpg",
+            "spark-1.jpg"
+        ],
+        "places": ["/chevrolet-dagupan"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "Built for Bright Days",
+        "brand": "Chevrolet",
+        "image": [
+            "ev.jpg",
+            "cap-2.jpg",
+            "tahoe-1.jpg",
+            "spark-2.jpg",
+            "phev-1.jpg",
+            "groove-2.jpg"
+        ],
+        "places": ["/chevrolet-ilocos-norte"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "Big Discounts!",
+        "brand": "Chevrolet",
+        "image": ["chevpam.jpg"],
+        "places": ["/chevrolet-pampanga"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "It's Time to Say Yes to Ford Year-End Deals.",
+        "brand": "Ford",
+        "image": ["CRMDM-PRM-17901.png"],
+        "places": ["/ford-cabanatuan"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "It's Time to Say Yes to Ford Year-End Deals.",
+        "brand": "Ford",
+        "image": ["EVSP.png", "MMACH.png", "Merged.png"],
+        "places": ["/ford-cabanatuan"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "It's Time to Say Yes to Ford Year-End Deals.",
+        "brand": "Ford",
+        "image": ["EVWT.png", "TER.png", "WTX.png"],
+        "places": ["/ford-tarlac"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "MORE THAN A RIDE, A PARTNER IN PROGRESS",
+        "brand": "Foton",
+        "image": [
+            "HARABAS MILER MPV (1).jpg",
+            "HARABAS TM300 WINGVAN (1).jpg",
+            "TORNADO M2E-E4 FVAN (1).jpg",
+            "TORNADO M2E-E4 MPV (1).jpg",
+            "TORNADO M4.2C DROPSIDE (1).jpg",
+            "TORNADO M4.2C FVAN (1).jpg",
+            "TRAVELLER X 16S AT (1).jpg",
+            "TRAVELLER X 16S MT (1).jpg",
+            "TUNLAND V7 4X4 AT.jpg",
+            "TUNLAND V9 4X4 AT.jpg"
+        ],
+        "places": ["/foton-bacolor-pampanga"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "Make Your Holidays Glow. Wrap Up the Year with Haima.",
+        "brand": "Haima",
+        "image": ["S7.jpg", "v70.jpg"],
+        "places": ["/haima-la-union"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "Unwrap the magic of driving, Your holiday dream car awaits",
+        "brand": "Hyundai",
+        "image": ["h100 (59).jpg", "stargazer (28).jpg"],
+        "places": ["/hyundai-bataan"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "Unwrap the magic of driving, Your holiday dream car awaits",
+        "brand": "Hyundai",
+        "image": ["kona (44).jpg", "venue (48).jpg"],
+        "places": ["/hyundai-dagupan"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "Unwrap the magic of driving, Your holiday dream car awaits",
+        "brand": "Hyundai",
+        "image": ["stargazer (24).jpg", "Staria (43).jpg"],
+        "places": ["/hyundai-la-union"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "Unwrap the magic of driving, Your holiday dream car awaits",
+        "brand": "Hyundai",
+        "image": ["staria hev.jpg", "staria premium 7.jpg"],
+        "places": ["/hyundai-baliwag"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "Pre-Christmas Hot Deals. Feast of Savings.",
+        "brand": "Hyundai - Trucks and Busses",
+        "image": [
+            "COUNTY NEW BREEZE.jpg",
+            "HD78 CAB & CHASIS.jpg",
+            "SOLATI H350.jpg"
+        ],
+        "places": ["/hyundai-tb-baliwag"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "Electrify Your Drive, Amplify Your Savings!",
+        "brand": "Jetour",
+        "image": ["T1 IDM.jpg", "t2 idm 4x2.jpg", "T2 IDM 4X4.png"],
+        "places": ["/jetour-calasiao"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "Electrify Your Drive, Amplify Your Savings!",
+        "brand": "Jetour",
+        "image": ["SO8 IDM.jpg", "X70 (1).jpg"],
+        "places": ["/jetour-dau"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "The Kia Sonet, EV3, Sportage, EV5, Soluto, and K2500. Excellence Meets the Holiday Spirit.",
+        "brand": "KIA",
+        "image": ["carnival.jpg", "K2500.jpg"],
+        "places": ["/kia-clark"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "The Kia Sonet, EV3, Sportage, EV5, Soluto, and K2500. Excellence Meets the Holiday Spirit.",
+        "brand": "KIA",
+        "image": ["EV3 (5).jpg", "Ev5 (4).jpg"],
+        "places": ["/kia-pangasinan"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "The Kia Sonet, EV3, Sportage, EV5, Soluto, and K2500. Excellence Meets the Holiday Spirit.",
+        "brand": "KIA",
+        "image": ["ev6.jpg", "ev9.jpg"],
+        "places": ["/kia-pampanga"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "The Kia Sonet, EV3, Sportage, EV5, Soluto, and K2500. Excellence Meets the Holiday Spirit.",
+        "brand": "KIA",
+        "image": ["Sonet.jpg", "Soluto.jpg"],
+        "places": ["/kia-isabela"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "The Kia Sonet, EV3, Sportage, EV5, Soluto, and K2500. Excellence Meets the Holiday Spirit.",
+        "brand": "KIA",
+        "image": ["sorento.jpg"],
+        "places": ["/kia-baliwag"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "The Kia Sonet, EV3, Sportage, EV5, Soluto, and K2500. Excellence Meets the Holiday Spirit.",
+        "brand": "KIA",
+        "image": ["sportage.jpg"],
+        "places": ["/kia-malolos"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "Deals Worth Driving Home",
+        "brand": "Mazda",
+        "image": ["BT-50 4X4 (2).jpg", "CX-5.jpg"],
+        "places": ["/mazda-pampanga"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "Deals Worth Driving Home",
+        "brand": "Mazda",
+        "image": ["CX-60 (5).jpg", "CX-60 TURBO.jpg", "MAZDA 2 (7).jpg"],
+        "places": ["/mazda-tarlac"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "Deals Worth Driving Home",
+        "brand": "Mazda",
+        "image": ["CX-60 (1).png", "MAZDA 3.png"],
+        "places": ["/mazda-cabanatuan"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "Cruise into Christmas. Make the Holidays More Memorable.",
+        "brand": "Mitsubishi Carworld",
+        "image": [
+            "destinator (4).jpg",
+            "L300 (3).jpg",
+            "mirage (6).jpg",
+            "montero (3).jpg"
+        ],
+        "places": ["/carworld-bataan"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "Cruise into Christmas. Make the Holidays More Memorable.",
+        "brand": "Mitsubishi Carworld",
+        "image": [
+            "outlander (2).jpg",
+            "triton (3).jpg",
+            "versa (2).jpg",
+            "xforce (2).jpg",
+            "xpander (2).jpg"
+        ],
+        "places": ["/carworld-marilao"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "Ready, Set, November! Elevate your City Drive with Suzuki!",
+        "brand": "Suzuki",
+        "image": ["CARRY UV.jpg", "DZIRE.jpg"],
+        "places": ["/suzuki-clark-satellite"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "Ready, Set, November! Elevate your City Drive with Suzuki!",
+        "brand": "Suzuki",
+        "image": ["APV GLX.jpg", "JIMNY RED.jpg"],
+        "places": ["/suzuki-ilocos-norte"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "Ready, Set, November! Elevate your City Drive with Suzuki!",
+        "brand": "Suzuki",
+        "image": ["ERTIGA GLX.jpg", "FRONX GLX.jpg"],
+        "places": ["/suzuki-bataan"],
+        "startDate": "",
+        "endDate": ""
+    },
+    {
+        "title": "Ready, Set, November! Elevate your City Drive with Suzuki!",
+        "brand": "Suzuki",
+        "image": ["SPRESSO.jpg", "XL7.jpg"],
+        "places": ["/suzuki-san-fernando"],
+        "startDate": "",
+        "endDate": ""
+    }
+]

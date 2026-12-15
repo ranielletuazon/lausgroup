@@ -435,7 +435,7 @@ export default function RoadsideAssistance() {
                         <div className="mt-6 space-y-10">
                             {TERMS.map((group, index) => (
                                 <div key={group.title}>
-                                    <h3 className="border-l-4 border-red-600 pl-3 text-xl font-bold">
+                                    <h3 className="text-xl font-bold">
                                         {["I", "II", "III"][index]}.{" "}
                                         {group.title}
                                     </h3>

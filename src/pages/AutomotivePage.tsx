@@ -4,6 +4,7 @@ import { Clock, ExternalLink, Mail, MapPin, Phone } from "lucide-react";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import HeroBanner from "../components/HeroBanner";
+import PromoCarousel from "../components/PromoCarousel";
 import NotFound from "./NotFound";
 import { automotiveBrands, trucksBuses } from "../assets/data";
 
@@ -146,7 +147,7 @@ export default function AutomotivePage() {
                 ) : (
                     /* ===== One dealership: contact details and the contact form ===== */
                     <div className="container mx-auto grid gap-8 px-4 py-10 md:py-14 lg:grid-cols-[minmax(0,1fr)_24rem] lg:gap-12">
-                        {/* Sidebar: department details (above the form on phones) */}
+                        {/* Sidebar: department details and promos (above the form on phones) */}
                         <aside className="space-y-6 lg:sticky lg:top-20 lg:order-2 lg:self-start">
                             {department && (
                                 <div className="overflow-hidden rounded-md bg-white shadow-sm ring-1 ring-neutral-200">
@@ -306,6 +307,9 @@ export default function AutomotivePage() {
                                     </div>
                                 </div>
                             )}
+
+                            {/* Promos for this dealership (from promos.json, hidden when there are none) */}
+                            <PromoCarousel place={pathname} />
                         </aside>
 
                         {/* Contact form (iframe from the CRM) */}
