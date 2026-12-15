@@ -34,17 +34,17 @@ export default function Footer() {
     const SOCIALS = [
         {
             label: "LausGroup on YouTube",
-            href: "https://www.youtube.com/",
+            href: "https://www.youtube.com/@lausgroupcompanies7204",
             icon: "M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17 M10 15l5-3-5-3z",
         },
         {
             label: "LausGroup on Instagram",
-            href: "https://www.instagram.com/",
+            href: "https://www.instagram.com/lausgroupofficial/",
             icon: "M8 3h8a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8a5 5 0 0 1 5-5z M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0z M17.5 6.5h.01",
         },
         {
             label: "LausGroup on Facebook",
-            href: "https://www.facebook.com/",
+            href: "https://www.facebook.com/LausGroupComplex",
             icon: "M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z",
         },
     ];

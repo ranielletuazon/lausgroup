@@ -3,11 +3,40 @@
 
 <head>
   <meta charset="UTF-8" />
-  <link rel="icon" type="image/png" href="/lausgroup-logo.png" />
+  <!-- Favicon: Google Search shows a square icon whose size is a multiple of 48px -->
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta property="og:site_name" content="LausGroup" />
+  <meta name="application-name" content="LausGroup" />
+  <meta name="apple-mobile-web-app-title" content="LausGroup" />
+
+  <!-- Site name in Google Search: shows "LausGroup" above the link instead of "lausgroup.com.ph" -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://lausgroup.com.ph/#website",
+          "name": "LausGroup",
+          "alternateName": ["LausGroup of Companies", "Laus Group"],
+          "url": "https://lausgroup.com.ph/",
+          "publisher": { "@id": "https://lausgroup.com.ph/#organization" }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://lausgroup.com.ph/#organization",
+          "name": "LausGroup",
+          "alternateName": "LausGroup of Companies",
+          "url": "https://lausgroup.com.ph/",
+          "logo": "https://lausgroup.com.ph/lausgroup-logo.png"
+        }
+      ]
+    }
+  </script>
   <title>LausGroup - A Passion for Cars & Customer Care</title>
-  <meta name="description"
-    content="LausGroup of Companies is the largest multi-brand automotive dealership network in the Philippines, with businesses in motorbikes, food, real estate, hotels and media." />
   <meta name="theme-color" content="#dc2626" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

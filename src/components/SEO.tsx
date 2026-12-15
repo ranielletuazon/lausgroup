@@ -58,7 +58,7 @@ export default function SEO({
             <meta property="og:image" content={resolvedImage} />
             <meta property="og:url" content={resolvedUrl} />
             <meta property="og:type" content={type} />
-            <meta property="og:site_name" content={SITE_NAME} />
+            {/* og:site_name is in index.html, so Google sees it without running JavaScript */}
             <meta property="og:locale" content="en_PH" />
 
             {/* Twitter / X previews */}
