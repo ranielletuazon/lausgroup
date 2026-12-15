@@ -1,4 +1,5 @@
 import Header from "../components/Header";
+import SEO from "../components/SEO";
 import Footer from "../components/Footer";
 
 export default function ContactUs() {
@@ -7,6 +8,10 @@ export default function ContactUs() {
 
     return (
         <>
+            <SEO
+                title="Contact Us"
+                description="Get in touch with LausGroup of Companies in San Fernando, Pampanga. Find our address, phone numbers and contact form."
+            />
             <Header />
             <main className="w-full max-w-full bg-neutral-100 font-['Barlow'] text-neutral-900">
                 {/* Page header */}

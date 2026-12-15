@@ -1,4 +1,5 @@
 import Header from "../components/Header";
+import SEO from "../components/SEO";
 import Footer from "../components/Footer";
 
 export default function NotFound() {
@@ -12,6 +13,11 @@ export default function NotFound() {
 
     return (
         <>
+            <SEO
+                title="Page Not Found"
+                description="The page you are looking for could not be found."
+                noindex
+            />
             <Header />
             <main className="w-full max-w-full bg-neutral-100 font-['Barlow'] text-neutral-900">
                 <section className="container mx-auto flex flex-col items-center px-4 py-20 text-center lg:py-32">

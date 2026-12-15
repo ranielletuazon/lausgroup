@@ -1,4 +1,5 @@
 import Header from "../components/Header";
+import SEO from "../components/SEO";
 import Footer from "../components/Footer";
 import ImageViewer from "../components/ImageViewer";
 
@@ -28,6 +29,10 @@ export default function MissionVision() {
 
     return (
         <>
+            <SEO
+                title="Mission and Vision"
+                description="The mission, vision and values that drive LausGroup of Companies: a passion for cars and customer care."
+            />
             <Header />
             <main className="w-full max-w-full text-neutral-900">
                 {/* Page header */}

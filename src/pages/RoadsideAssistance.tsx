@@ -1,5 +1,6 @@
 import { Clock, Mail, Phone, ShieldCheck } from "lucide-react";
 import Header from "../components/Header";
+import SEO from "../components/SEO";
 import Footer from "../components/Footer";
 import HeroBanner from "../components/HeroBanner";
 import ImageViewer from "../components/ImageViewer";
@@ -232,6 +233,10 @@ export default function RoadsideAssistance() {
 
     return (
         <>
+            <SEO
+                title="LGCECE Roadside Assistance"
+                description="LausGroup LGCECE roadside assistance: help on the road when you need it. Learn what is covered and how to reach us."
+            />
             <Header />
             <main className="w-full max-w-full bg-neutral-100 text-neutral-900">
                 {/* ===== Hero banner ===== */}

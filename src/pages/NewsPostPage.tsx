@@ -6,6 +6,8 @@ import {
     ExternalLink,
 } from "lucide-react";
 import Header from "../components/Header";
+import SEO from "../components/SEO";
+import { toDescription } from "../utils/seo";
 import Footer from "../components/Footer";
 import ImageGallery from "../components/ImageGallery";
 import NotFound from "./NotFound";
@@ -54,6 +56,12 @@ export default function NewsPostPage() {
 
     return (
         <>
+            <SEO
+                title={post.title}
+                description={toDescription(post.excerpt || post.description)}
+                image={post.thumbnailUrl || undefined}
+                type="article"
+            />
             <Header />
             <main className="w-full max-w-full bg-neutral-100 text-neutral-900">
                 {/* ===== Page header: title, date and categories ===== */}

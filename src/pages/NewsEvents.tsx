@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { CalendarDays, ImageIcon } from "lucide-react";
 import Header from "../components/Header";
+import SEO from "../components/SEO";
 import Footer from "../components/Footer";
 import { newsPosts } from "../assets/data/news";
 
@@ -57,6 +58,10 @@ export default function NewsEvents() {
 
     return (
         <>
+            <SEO
+                title="News and Events"
+                description="The latest news, launches and events from LausGroup of Companies and its dealerships."
+            />
             <Header />
             <main className="w-full max-w-full bg-neutral-100 font-['Barlow'] text-neutral-900">
                 {/* Page header */}

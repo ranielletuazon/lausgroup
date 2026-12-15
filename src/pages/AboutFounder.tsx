@@ -1,4 +1,5 @@
 import Header from "../components/Header";
+import SEO from "../components/SEO";
 import Footer from "../components/Footer";
 import HeroBanner from "../components/HeroBanner";
 
@@ -89,6 +90,11 @@ export default function AboutFounder() {
 
     return (
         <>
+            <SEO
+                title="About the Founder, Levy P. Laus"
+                description="The story of Levy P. Laus, founder, Chairman and CEO of LausGroup of Companies, and how it all began in San Fernando, Pampanga."
+                type="profile"
+            />
             <Header />
             <main className="w-full max-w-full font-['Barlow'] text-neutral-900">
                 <HeroBanner slides={HERO_SLIDES} />

@@ -1,6 +1,8 @@
 import { useParams } from "react-router-dom";
 import { ExternalLink, MapPin, Phone } from "lucide-react";
 import Header from "../components/Header";
+import SEO from "../components/SEO";
+import { toDescription } from "../utils/seo";
 import Footer from "../components/Footer";
 import NotFound from "./NotFound";
 import { affiliates, mediaGroup } from "../assets/data";
@@ -52,6 +54,14 @@ export default function AffiliatePage() {
 
     return (
         <>
+            <SEO
+                title={affiliate.brandName}
+                description={
+                    toDescription(description.join(" ")) ||
+                    `${affiliate.brandName}, a LausGroup affiliate${affiliate.address ? ` at ${affiliate.address}` : ""}.`
+                }
+                image={bannerUrl || affiliate.logo || undefined}
+            />
             <Header />
             <main className="w-full max-w-full bg-neutral-100 font-['Barlow'] text-neutral-900">
                 {/* Page header */}

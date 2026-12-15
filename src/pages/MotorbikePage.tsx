@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useLocation } from "react-router-dom";
 import { Clock, ExternalLink, MapPin, Phone } from "lucide-react";
 import Header from "../components/Header";
+import SEO from "../components/SEO";
 import Footer from "../components/Footer";
 import NotFound from "./NotFound";
 import { motorbikes } from "../assets/data";
@@ -30,6 +31,11 @@ export default function MotorbikePage() {
 
     return (
         <>
+            <SEO
+                title={dealership.brandName}
+                description={`${dealership.brandName}, a LausGroup motorbike dealership. Find sales, service and parts contacts, opening hours and directions.`}
+                image={bannerUrl || dealership.logo || undefined}
+            />
             <Header />
             <main className="w-full max-w-full bg-neutral-100 text-neutral-900">
                 {/* ===== Banner with the name on top (dark band when there's no banner) ===== */}

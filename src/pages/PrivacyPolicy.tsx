@@ -1,5 +1,6 @@
 import { Mail } from "lucide-react";
 import Header from "../components/Header";
+import SEO from "../components/SEO";
 import Footer from "../components/Footer";
 
 // One part of a policy: a heading, its paragraphs, and an optional bullet list
@@ -252,6 +253,10 @@ export default function PrivacyPolicy() {
 
     return (
         <>
+            <SEO
+                title="Privacy Policy"
+                description="Read the LausGroup privacy policy: how we collect, use and protect your personal information."
+            />
             <Header />
             <main className="w-full max-w-full bg-neutral-100 text-neutral-900">
                 {/* Page header */}

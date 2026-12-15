@@ -1,4 +1,5 @@
 import Header from "../components/Header";
+import SEO from "../components/SEO";
 import Footer from "../components/Footer";
 import { affiliates, foodGroup, mediaGroup } from "../assets/data";
 
@@ -28,6 +29,10 @@ export default function Affiliates() {
 
     return (
         <>
+            <SEO
+                title="Affiliates"
+                description="LausGroup affiliates across the auto industry, food, real estate, hotels and media in Central and Northern Luzon."
+            />
             <Header />
             <main className="w-full max-w-full bg-neutral-100 text-neutral-900">
                 {/* Page header */}
