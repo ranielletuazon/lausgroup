@@ -1124,7 +1124,21 @@
                 "href": "/mazda-cabanatuan",
                 "logoImage": "mazdacabanatuanlogo.jpg",
                 "banners": ["mazdacabanatuanbanner.jpg"],
-                "departments": [],
+                "departments": [
+                    {
+                        "name": "Sales",
+                        "address": "Maharlika Highway, Sumacab Este, Cabanatuan City, Nueva Ecija, 3100, Philippines",
+                        "phones": [
+                            "+63 918-854-2513 - Sales, Operations",
+                            "+63 919 078 8497 - Sales",
+                            "+63 918 854 2515 - Services, Parts"
+                        ],
+                        "hours": [
+                            "Monday to Friday: 8:30AM - 5:30PM",
+                            "Saturday: 8:30AM - 5:00PM"
+                        ]
+                    }
+                ],
                 "formUrl": "https://crm.lausgroup.com.ph/ContactUsNew/?dealerid=MAZ-CAB",
                 "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=15P_cjf9LfV7DbPtkMwMxQ6VRlpOxmYY&ehbc=2E312F"
             }
