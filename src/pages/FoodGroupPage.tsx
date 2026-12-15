@@ -1,6 +1,8 @@
 import { useLocation } from "react-router-dom";
 import { Clock, ExternalLink, MapPin, Phone } from "lucide-react";
 import Header from "../components/Header";
+import SEO from "../components/SEO";
+import { toDescription } from "../utils/seo";
 import Footer from "../components/Footer";
 import NotFound from "./NotFound";
 import { foodGroup } from "../assets/data";
@@ -28,6 +30,14 @@ export default function FoodGroupPage() {
 
     return (
         <>
+            <SEO
+                title={restaurant.brandName}
+                description={
+                    toDescription(description.join(" ")) ||
+                    `${restaurant.brandName} branches of LausGroup in Pampanga: addresses, phone numbers and opening hours.`
+                }
+                image={bannerUrl || restaurant.logo || undefined}
+            />
             <Header />
             <main className="w-full max-w-full bg-neutral-100 font-['Barlow'] text-neutral-900">
                 {/* ===== Banner with the name on top (dark band when there's no banner) ===== */}

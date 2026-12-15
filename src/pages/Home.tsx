@@ -1,6 +1,8 @@
 import type { CSSProperties } from "react";
 import { Layers, MessageSquareQuote, Wallet, Wrench } from "lucide-react";
 import Header from "../components/Header";
+import SEO from "../components/SEO";
+import { DEFAULT_DESCRIPTION } from "../utils/seo";
 import Footer from "../components/Footer";
 import {
     automotiveBrands,
@@ -140,6 +142,10 @@ const centerLastRow = (index: number, total: number): CSSProperties => {
 export default function Home() {
     return (
         <>
+            <SEO
+                title="LausGroup - A Passion for Cars & Customer Care"
+                description={DEFAULT_DESCRIPTION}
+            />
             <Header />
             <main className="w-full max-w-full text-neutral-900">
                 {/* Hero + tagline */}

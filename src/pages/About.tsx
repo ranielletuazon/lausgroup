@@ -1,5 +1,6 @@
 import { ArrowRight, Building2, Target, UserRound } from "lucide-react";
 import Header from "../components/Header";
+import SEO from "../components/SEO";
 import Footer from "../components/Footer";
 
 export default function About() {
@@ -27,6 +28,10 @@ export default function About() {
 
     return (
         <>
+            <SEO
+                title="About Us"
+                description="Learn about LausGroup of Companies: our company profile, our mission and vision, and the story of our founder, Levy P. Laus."
+            />
             <Header />
             <main className="w-full max-w-full bg-neutral-100 text-neutral-900">
                 {/* Page header */}

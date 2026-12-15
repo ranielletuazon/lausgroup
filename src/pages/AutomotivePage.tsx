@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useLocation } from "react-router-dom";
 import { Clock, ExternalLink, Mail, MapPin, Phone } from "lucide-react";
 import Header from "../components/Header";
+import SEO from "../components/SEO";
 import Footer from "../components/Footer";
 import HeroBanner from "../components/HeroBanner";
 import PromoCarousel from "../components/PromoCarousel";
@@ -62,6 +63,15 @@ export default function AutomotivePage() {
 
     return (
         <>
+            <SEO
+                title={name}
+                description={
+                    brand
+                        ? `${name} dealerships of LausGroup. Find sales, service and parts contacts, opening hours, promos and directions.`
+                        : `${name}, a ${parentBrand?.brandName ?? ""} dealership of LausGroup. Find sales, service and parts contacts, opening hours, promos and directions.`
+                }
+                image={source.bannerUrls[0] || source.logo || undefined}
+            />
             <Header />
             <main className="w-full max-w-full bg-neutral-100 text-neutral-900">
                 {/* ===== Hero banner (carousel when there are 2 or more) ===== */}

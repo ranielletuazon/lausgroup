@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { ExternalLink, MapPin, Quote } from "lucide-react";
 import Header from "../components/Header";
+import SEO from "../components/SEO";
 import Footer from "../components/Footer";
 
 // TODO: import your images, then delete the two empty constants below
@@ -51,6 +52,10 @@ export default function CompanyProfile() {
 
     return (
         <>
+            <SEO
+                title="Company Profile"
+                description="The history of LausGroup of Companies, its businesses across automotive, food, real estate, hotels and media, and the people behind them."
+            />
             <Header />
             <main className="w-full max-w-full font-['Barlow'] text-neutral-900">
                 {/* Page header */}

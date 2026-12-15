@@ -1,4 +1,5 @@
 import Header from "../components/Header";
+import SEO from "../components/SEO";
 import Footer from "../components/Footer";
 import { motorbikes } from "../assets/data";
 
@@ -10,6 +11,10 @@ export default function Motorbikes() {
 
     return (
         <>
+            <SEO
+                title="Motorbike Dealerships"
+                description="Discover LausGroup motorbike dealerships in Pampanga: Aprilia, BMW Motorrad, Moto Guzzi, Harley-Davidson, Vespa, CFMOTO and Triumph. Sales, service and parts."
+            />
             <Header />
             <main className="w-full max-w-full bg-neutral-100 text-neutral-900">
                 {/* Page header */}

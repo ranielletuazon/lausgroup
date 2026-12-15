@@ -1,4 +1,5 @@
 import Header from "../components/Header";
+import SEO from "../components/SEO";
 import Footer from "../components/Footer";
 import { automotiveBrands, trucksBuses } from "../assets/data";
 
@@ -22,6 +23,10 @@ export default function Automotive() {
 
     return (
         <>
+            <SEO
+                title="Automotive Brands and Dealerships"
+                description="Explore the car, truck and bus brands of LausGroup, the largest multi-brand automotive dealership network in the Philippines. Find a dealership near you."
+            />
             <Header />
             <main className="w-full max-w-full bg-neutral-100 text-neutral-900">
                 {/* Page header */}
