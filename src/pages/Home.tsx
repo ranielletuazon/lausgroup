@@ -17,6 +17,7 @@ import HeroBanner from "../components/HeroBanner";
 import heroBanner from "../assets/images/herobanner.jpg";
 import heroBanner2 from "../assets/images/herobanner2.jpg";
 import heroBanner3 from "../assets/images/herobanner3.jpg";
+import heroBanner4 from "../assets/images/herobanner4.png";
 import home1 from "../assets/images/home1.jpg";
 import home2 from "../assets/images/home2.jpg";
 import home3 from "../assets/images/home3.jpg";
@@ -24,8 +25,9 @@ import home3 from "../assets/images/home3.jpg";
 // Add a second image here and the hero becomes a carousel automatically.
 const heroSlides = [
     { src: heroBanner, alt: "Carworld Pampanga - The Home of Mitsubishi" },
-    { src: heroBanner3, alt: "Carworld Pampanga - The Home of Mitsubishi" },
-    { src: heroBanner2, alt: "Carworld Pampanga - The Home of Mitsubishi" },
+    { src: heroBanner3, alt: "Corporate Guarantee Banner" },
+    { src: heroBanner2, alt: "Sunstar" },
+    { src: heroBanner4, alt: "LausGroup 50 Years" },
     // { src: heroBanner2, alt: "..." },
 ];
 
@@ -153,9 +155,7 @@ export default function Home() {
 
                     <div className="border-t-4 border-red-600 bg-black text-white">
                         <div className="container mx-auto flex flex-col items-center gap-6 px-4 py-8 text-center md:flex-row md:justify-center md:py-9 md:text-left">
-                            <p
-                                className="text-3xl font-bold italic leading-tight md:text-4xl"
-                            >
+                            <p className="text-3xl font-bold italic leading-tight md:text-4xl">
                                 A Passion for Cars &amp; Customer Care.
                             </p>
                         </div>
@@ -234,9 +234,7 @@ export default function Home() {
                                 />
                                 <div className="flex flex-1 flex-col justify-between gap-4 p-6 sm:flex-row sm:items-end">
                                     <div>
-                                        <h3
-                                            className="text-2xl font-bold"
-                                        >
+                                        <h3 className="text-2xl font-bold">
                                             {promo.title}
                                         </h3>
                                         <p className="mt-1 max-w-sm text-neutral-600">
@@ -268,9 +266,7 @@ export default function Home() {
                     />
 
                     <div className="container relative mx-auto px-4 py-16 md:py-24">
-                        <h2
-                            className="text-center text-4xl font-bold leading-none md:text-5xl"
-                        >
+                        <h2 className="text-center text-4xl font-bold leading-none md:text-5xl">
                             Why choose us
                         </h2>
 
@@ -286,9 +282,7 @@ export default function Home() {
                                             strokeWidth={1.5}
                                             aria-hidden="true"
                                         />
-                                        <h3
-                                            className="text-2xl font-bold"
-                                        >
+                                        <h3 className="text-2xl font-bold">
                                             {title}
                                         </h3>
                                         <p

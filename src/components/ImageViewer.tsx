@@ -34,7 +34,7 @@ export default function ImageViewer({
             <button
                 type="button"
                 onClick={() => setOpen(true)}
-                className="group relative block min-h-40 w-full overflow-hidden rounded-md bg-neutral-50 ring-1 ring-neutral-200 transition hover:ring-red-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-600"
+                className="group relative block min-h-40 w-full overflow-hidden rounded-md bg-neutral-50 ring-1 ring-neutral-200 transition hover:ring-red-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-600 cursor-pointer"
             >
                 <img
                     src={src}
