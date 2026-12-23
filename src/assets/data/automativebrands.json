@@ -118,7 +118,16 @@
             {
                 "name": "Contact Number/s",
                 "address": "Jose Abad Santos Avenue, Macabacle, Bacolor, Pampanga",
-                "phones": ["+63 918 854 2256 - Sales, Services, Parts"],
+                "phones": [
+                    "+63 919 065 0051 - Sales",
+                    "+63 919 065 6710 - Sales",
+                    "+63 919 065 6711 - Sales",
+                    "+63 999 226 6049 - Sales",
+                    "+63 998 862 7899 - Sales",
+                    "+63 918 854 2943 - Services",
+                    "+63 918 854 2263 - CRM",
+                    "+63 918 854 2256 - Operations"
+                ],
                 "hours": [
                     "Monday to Friday: 8:30AM - 5:30PM",
                     "Saturday: 8:30AM - 5:00PM"
@@ -165,8 +174,15 @@
                         "address": "Dagupan-Binmaley Road, Dagupan, Pangasinan, Philippines, 2400",
                         "phones": [
                             "+63 918 854 2423 - Sales",
-                            "+63 918 854 2309 - Services, Parts"
+                            "+63 918 854 2424 - Sales",
+                            "+63 918 854 2718 - Services",
+                            "+63 998 587 8203 - Services",
+                            "+63 918 854 2422 - CRM",
+                            "+63 918 854 2309 - Parts",
+                            "+63 918 854 2370 - Operations",
+                            "+63 75 523 7777"
                         ],
+
                         "hours": [
                             "Monday to Friday: 8:30AM - 5:30PM",
                             "Saturday: 8:30AM - 5:00PM"
@@ -266,7 +282,16 @@
                     {
                         "name": "Contact Number/s",
                         "address": "LGC Automotive Services Bldg., M.A. Roxas Highway, Clark Freeport Zone 2009",
-                        "phones": ["+63 998 590 0383 - Sales, Services, Parts"],
+                        "phones": [
+                            "+63 998 599 0588 - Sales",
+                            "+63 998 587 8486 - Services",
+                            "+63 998 967 0827 - Services",
+                            "+63 998 967 2757 - CRM",
+                            "+63 998 966 8937 - CRM",
+                            "+63 998 967 0826 - Parts",
+                            "+63 998 590 0383 - BM"
+                        ],
+
                         "hours": [
                             "Monday to Friday: 8:30AM - 5:30PM",
                             "Saturday: 8:30AM - 5:00PM"
@@ -287,8 +312,10 @@
                         "address": "Lucao District, Dagupan City, 2400, Philippines",
                         "phones": [
                             "+63 918 854 2948 - Sales",
-                            "+63 918 854 2145 - Services, Parts",
-                            "+63 918 854 2165 - Services, Parts"
+                            "+63 918 854 2197 - Sales",
+                            "+63 918 854 2452 - Services, Parts",
+                            "+63 918 854 2145 - CRM",
+                            "+63 918 854 2301 - CRM"
                         ],
                         "hours": [
                             "Monday to Friday: 8:30AM - 5:30PM",
@@ -309,8 +336,10 @@
                         "name": "Contact Number/s",
                         "address": "San Marcos, San Nicolas, Ilocos Norte, 2901, Philippines",
                         "phones": [
+                            "+63 918 854 2276 - Sales",
                             "+63 918 854 2300 - Sales",
-                            "+63 918 854 2275 - Services, Parts"
+                            "+63 919 062 1429 - Services",
+                            "+63 917 575 992 - CRM"
                         ],
                         "hours": [
                             "Monday to Friday: 8:30AM - 5:30PM",
@@ -332,9 +361,13 @@
                         "address": "National Highway, Batal, Santiago City, Isabela 3311, Philippines",
                         "phones": [
                             "+63 928 550 0803 - Sales",
-                            "+63 918 854 2398 - Services, Parts",
-                            "+63 917 551 5853 - Services, Parts"
+                            "+63 918 854 2374 - Sales",
+                            "+63 918 854 2782 - Sales",
+                            "+63 998 587 8244 - Services",
+                            "+63 918 854 2398 - CRM",
+                            "+63 919 065 0025 - Parts"
                         ],
+
                         "hours": [
                             "Monday to Friday: 8:30AM - 5:30PM",
                             "Saturday: 8:30AM - 5:00PM"
@@ -354,10 +387,19 @@
                         "name": "Contact Number/s",
                         "address": "186 E. Rodriguez Jr. Ave., Bagumbayan, Quezon City, 1110, Philippines",
                         "phones": [
-                            "+63 998 954 2814 - Sales",
+                            "+63 918 854 2730 - Sales",
+                            "+63 918 854 2292 - Sales",
                             "+63 998 587 8331 - Services",
-                            "+63 918 854 2239 - Parts"
+                            "+63 998 954 2814 - CRM",
+                            "+63 917 898 3673 - CRM",
+                            "+63 918 854 2728 - CRM",
+                            "+63 908 874 6734 - CRM",
+                            "+63 918 854 2740 - Parts",
+                            "+63 918 854 2239 - Parts",
+                            "+63 918 854 2724 - Operations",
+                            "+63 918 854 2730 - Operations"
                         ],
+
                         "hours": [
                             "Monday to Friday: 8:30AM - 5:30PM",
                             "Saturday: 8:30AM - 5:00PM"
@@ -470,9 +512,12 @@
                         "name": "Contact Number/s",
                         "address": "McArthur Highway, San Nicolas, Tarlac City, Tarlac, 2300, Philippines",
                         "phones": [
-                            "+63 918 854 2322 - Sales",
-                            "+63 918 854 2934 - Services, Parts",
-                            "+63 919 003 6317 - Services, Parts"
+                            "+63 998 966 8707 - Sales",
+                            "+63 998 587 8247 - Services, Parts",
+                            "+63 918 854 2466 - Services, Parts",
+                            "+63 918 854 2934 - CRM",
+                            "+63 919 003 6317 - CRM",
+                            "+63 918 854 2322 - Operations"
                         ],
                         "hours": [
                             "Monday to Friday: 8:30AM - 5:30PM",
@@ -623,11 +668,11 @@
                         "name": "Contact Number/s",
                         "address": "DRT. Highway, Baliwag, 3006 Bulacan, Philippines",
                         "phones": [
-                            "+63 918 854 2376 - Sales",
                             "+63 919 065 6402 - Sales",
-                            "+63 998 584 7987 - Services",
-                            "+63 918 854 2996 - Services",
-                            "+63 918 854 2130 - Parts"
+                            "+63 918 854 2650 - Services, Parts",
+                            "+63 998 584 7987 - Services, Parts",
+                            "+63 918 854 2996 - CRM",
+                            "+63 918 854 2376 - Operations"
                         ],
                         "hours": [
                             "Monday to Friday: 8:30AM - 5:30PM",
@@ -785,7 +830,10 @@
                     {
                         "name": "Contact Number/s",
                         "address": "LGC Automotive Services Bldg MA, Manuel A. Roxas Hwy, Clark Freeport, 2023 Pampanga",
-                        "phones": ["+63 998 590 2658 - Sales, Services, Parts"],
+                        "phones": [
+                            "+63 998 590 2658 - Sales, Services, Parts",
+                            "+63 45 499 5562 - Operations"
+                        ],
                         "hours": [
                             "Monday to Friday: 8:30AM - 5:30PM",
                             "Saturday: 8:30AM - 5:00PM"
@@ -916,8 +964,14 @@
                         "address": "LGC Automotive Services Building, M.A. Roxas Avenue Clark, Pampanga, Philippines",
                         "phones": [
                             "+63 998 587 8258 - Sales",
-                            "+63 998 595 5875 - Services, Parts"
+                            "+63 919 065 0045 - Sales",
+                            "+63 998 587 8260 - Sales",
+                            "+63 998 587 8259 - Sales",
+                            "+63 45 499 8040 - Sales",
+                            "+63 998 595 5875 - Services, Parts",
+                            "+63 998 981 0597 - CRM"
                         ],
+
                         "hours": [
                             "Monday to Friday: 8:30AM - 5:30PM",
                             "Saturday: 8:30AM - 5:00PM"
@@ -999,9 +1053,9 @@
                         "name": "Contact Number/s",
                         "address": "McArthur Highway, Barangay Ambonao, Calasiao, Pangasinan, Philippines,2418",
                         "phones": [
-                            "+63 918 854 2456 - Sales, Services, Parts",
-                            "+63 918 854 2410 - Sales, Services, Parts",
-                            "+63 918 854 2378 - After Sales"
+                            "+63 918 854 2456 - Sales",
+                            "+63 918 854 2346 - Sales",
+                            "+63 918 854 2378 - Services, Parts"
                         ],
                         "hours": [
                             "Monday to Friday: 8:30AM - 5:30PM",
@@ -1056,7 +1110,9 @@
                         "address": "Lucao District, Dagupan City, 2400, Philippines",
                         "phones": [
                             "+63 918 854 2713 - Sales",
-                            "+63 918 854 2380 - Services, Parts"
+                            "+63 918 854 2936 - Sales",
+                            "+63 918 854 2380 - Services",
+                            "+63 919 065 0314 - CRM"
                         ],
                         "hours": [
                             "Monday to Friday: 8:30AM - 5:30PM",
@@ -1100,7 +1156,13 @@
                     {
                         "name": "Sales",
                         "address": "McArthur Highway, San Roque, Tarlac City",
-                        "phones": ["+63 918 854 2302", "+63 45 491 1598"],
+                        "phones": [
+                            "+63 918 854 2325 - Sales",
+                            "+63 918 854 2184 - Sales",
+                            "+63 918 854 2419 - Services, Parts",
+                            "+63 999 221 8013 - CRM"
+                        ],
+
                         "hours": [
                             "Monday to Friday: 8:30AM - 5:30PM",
                             "Saturday: 8:30AM - 5:00PM"
@@ -1154,7 +1216,11 @@
             {
                 "name": "Contact Number/s",
                 "address": "Levy P. Laus Corporate Centre, Event Centre Boulevard, LausGroup Complex, Jose Abad Santos Avenue",
-                "phones": ["+63 919 065 0041 - Sales, Services, Parts"],
+                "phones": [
+                    "+63 919 065 0041 - Sales",
+                    "+63 919 065 0029 - Services",
+                    "+63 919 065 0028 - CRM"
+                ],
                 "hours": [
                     "Monday to Friday: 8:30AM - 5:30PM",
                     "Saturday: 8:30AM - 5:00PM"
@@ -1207,11 +1273,15 @@
                         "name": "Contact Number/s",
                         "address": "McArthur Highway, Tabing-Ilog, Marilao, Bulacan, 3019, Philippines",
                         "phones": [
-                            "+63 918 854 2168 - Sales",
-                            "+63 918 854 2716 - Sales",
-                            "+63 998 587 8273 - Sales",
-                            "+63 918 854 2612 - Services, Parts",
-                            "+63 918 854 2764 - Services, Parts"
+                            "+63 998 587 8557 - Sales CRM",
+                            "+63 928 559 2107 - Sales Department",
+                            "+63 918 854 2716 - Sales Department",
+                            "+63 918 854 2168 - Sales Department",
+                            "+63 918 854 2764 - Service CRM",
+                            "+63 919 087 5833 - Service CRM",
+                            "+63 918 854 2612 - Service Department",
+                            "+63 998 587 8556 - Service Department",
+                            "+63 918 854 2712 - Parts Department"
                         ],
                         "hours": [
                             "Monday to Friday: 8:30AM - 5:30PM",
@@ -1427,7 +1497,12 @@
                     {
                         "name": "Contact Number/s",
                         "address": "LGC Automotive Services Bldg., M.A. Roxas Highway, Clark Freeport Zone 2009 Clark, Philippines",
-                        "phones": ["+63 918 854 2232 - Sales, Services, Parts"],
+                        "phones": [
+                            "+63 920 989 6901 - Sales",
+                            "+63 919 065 0046 - Sales",
+                            "+63 998 565 9104 - Services, Parts",
+                            "+63 920 943 9750 - CRM"
+                        ],
                         "hours": [
                             "Monday to Friday: 8:30AM - 5:30PM",
                             "Saturday: 8:30AM - 5:00PM"
@@ -1465,7 +1540,17 @@
                     {
                         "name": "Contact Number/s",
                         "address": "Mac Arthur Highway, Palihan, Hermosa Bataan, 2111",
-                        "phones": ["+63 918 854 2750 - Sales, Services, Parts"],
+                        "phones": [
+                            "+63 918 854 2793 - Sales",
+                            "+63 931 010 4013 - Sales",
+                            "+63 998 579 8935 - Sales",
+                            "+63 949 760 1350 - Sales",
+                            "+63 930 269 0666 - Sales",
+                            "+63 918 854 2749 - Services, Parts",
+                            "+63 909 498 4445 - CRM",
+                            "+63 918 854 2750 - Operations"
+                        ],
+
                         "hours": [
                             "Monday to Friday: 8:30AM - 5:30PM",
                             "Saturday: 8:30AM - 5:00PM"
